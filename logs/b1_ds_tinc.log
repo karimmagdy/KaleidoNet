@@ -1,0 +1,4 @@
+target=0.29 -> executed 150.2M (62.1% of active path)  soft=0.2900  lambda=2.3313  [101.3 min]
+
+closest to 134.9M: target=0.29 -> 150.2M (11.3% off)
+saved results/b1_ds_tinc.json

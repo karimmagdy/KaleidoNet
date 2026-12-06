@@ -1,0 +1,7 @@
+Files already downloaded and verified
+Files already downloaded and verified
+target=0.25 -> executed 98.3M (41.0% of active path)  soft=0.2499  lambda=2.9480  [16.7 min]
+target=0.30 -> executed 103.8M (43.3% of active path)  soft=0.2999  lambda=2.2856  [17.0 min]
+
+closest to 132.4M: target=0.30 -> 103.8M (21.6% off)
+saved results/b1_calib_a.json

@@ -197,6 +197,11 @@ class LagrangianPruningTrainer:
         grad_clip: float = 1.0,
         weight_decay: float = 0.01,
         device: str | None = None,
+        gated: bool = True,
+        anneal_tau: bool = False,
+        tau_start: float = 1.0,
+        tau_end: float = 0.1,
+        tau_anneal_steps: int = 2500,
     ):
         self.device = torch.device(device or _detect_device())
         self.model = model.to(self.device)
@@ -209,6 +214,23 @@ class LagrangianPruningTrainer:
         self.eval_interval = eval_interval
         self.grad_clip = grad_clip
         self.seed = seed
+        # gated=True  -> lambda * relu(violation): the standard hinge, whose
+        #                gradient is exactly zero whenever the constraint is
+        #                satisfied in expectation.
+        # gated=False -> lambda * violation: the ungated projected primal-dual
+        #                form (R2 #2 / R6 #4). The dual step below is already a
+        #                projection (clamp at 0), so this flag is the only
+        #                difference between the two formulations.
+        self.gated = gated
+        # B1 (R2 #3 / R6 #1): the schedule arm anneals the Gumbel temperature
+        # 1.0 -> 0.1 over 2,500 steps while this arm has always run at the
+        # ElasticLinear default of a FIXED tau = 5.0. That is a genuine
+        # confound. anneal_tau=True matches the schedule arm exactly; the
+        # default False preserves the original unmatched baseline.
+        self.anneal_tau = anneal_tau
+        self.tau_start = tau_start
+        self.tau_end = tau_end
+        self.tau_anneal_steps = tau_anneal_steps
 
         # Lagrangian dual variable (non-negative)
         self.lambda_val = torch.tensor(lambda_init, device=self.device, requires_grad=False)
@@ -240,6 +262,16 @@ class LagrangianPruningTrainer:
         self.task_loss_fn = nn.CrossEntropyLoss()
         self.global_step = 0
         self.best_val_loss = float("inf")
+        if self.anneal_tau:
+            self._set_tau()   # must follow global_step init
+
+    def _set_tau(self) -> None:
+        """Linear anneal, identical to KaleidoNetTrainer._anneal_tau."""
+        progress = min(self.global_step / max(self.tau_anneal_steps, 1), 1.0)
+        tau = self.tau_start + (self.tau_end - self.tau_start) * progress
+        for module in self.model.modules():
+            if hasattr(module, "tau"):
+                module.tau = tau
 
     def _warmup_lr_scale(self) -> float:
         if self.global_step >= self.warmup_steps:
@@ -265,8 +297,14 @@ class LagrangianPruningTrainer:
         flops_fraction = compute_soft_flops_fraction(self.model)
         constraint_violation = flops_fraction - self.target_flops_ratio
 
-        # Lagrangian penalty: lambda * max(0, violation)
-        flops_penalty = self.lambda_val * F.relu(constraint_violation)
+        # Lagrangian penalty. Gated: lambda * max(0, violation) -- gradient
+        # vanishes once the constraint is met. Ungated: lambda * violation --
+        # the primal gradient persists and instead decays with lambda, which
+        # the dual step drives to 0 when the model sits under budget.
+        if self.gated:
+            flops_penalty = self.lambda_val * F.relu(constraint_violation)
+        else:
+            flops_penalty = self.lambda_val * constraint_violation
 
         # Total loss
         total_loss = task_loss + flops_penalty
@@ -303,6 +341,8 @@ class LagrangianPruningTrainer:
             self.lambda_val.clamp_(min=0.0, max=self.lambda_max)
 
         self.global_step += 1
+        if self.anneal_tau:
+            self._set_tau()
 
         return {
             "total_loss": total_loss.item(),

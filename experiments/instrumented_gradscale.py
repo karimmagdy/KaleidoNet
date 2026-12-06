@@ -121,8 +121,6 @@ def main():
     ap.add_argument("--embed-dim", type=int, default=192)
     ap.add_argument("--num-heads", type=int, default=6)
     ap.add_argument("--target-flops-ratio", type=float, default=0.5)
-    ap.add_argument("--lambda-init", type=float, default=0.01)
-    ap.add_argument("--lambda-lr", type=float, default=0.01)
     ap.add_argument("--data-dir", type=str, default=None)
     ap.add_argument("--anneal-tau", action="store_true",
                     help="Anneal Gumbel tau 1.0->0.1 over the first 2500 steps "
@@ -144,7 +142,7 @@ def main():
     trainer = LagrangianPruningTrainer(
         model=model, train_loader=train_loader, val_loader=val_loader,
         target_flops_ratio=args.target_flops_ratio,
-        lr=3e-4, lambda_init=args.lambda_init, lambda_lr=args.lambda_lr,
+        lr=3e-4, lambda_init=0.01, lambda_lr=0.01,
         max_steps=args.steps, warmup_steps=int(args.steps * 0.05),
         seed=args.seed, log_interval=100,
         eval_interval=max(args.steps // 20, 100),
@@ -153,8 +151,7 @@ def main():
     out_dir = os.path.join(ROOT, "results", "gradscale")
     os.makedirs(out_dir, exist_ok=True)
     tau_tag = "tauanneal" if args.anneal_tau else "taufixed5"
-    lam_tag = "" if args.lambda_init == 0.01 else f"_lam{args.lambda_init:g}"
-    tag = f"gradscale_{args.dataset}_d{args.embed_dim}_{tau_tag}{lam_tag}_seed{args.seed}"
+    tag = f"gradscale_{args.dataset}_d{args.embed_dim}_{tau_tag}_seed{args.seed}"
     csv_path = os.path.join(out_dir, f"{tag}.csv")
     fp = open(csv_path, "w", newline="")
     w = csv.writer(fp)

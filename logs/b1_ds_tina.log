@@ -1,0 +1,4 @@
+target=0.23 -> executed 130.8M (54.1% of active path)  soft=0.2299  lambda=3.1556  [100.2 min]
+
+closest to 134.9M: target=0.23 -> 130.8M (3.0% off)
+saved results/b1_ds_tina.json

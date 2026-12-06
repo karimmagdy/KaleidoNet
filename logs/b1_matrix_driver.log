@@ -1,0 +1,7 @@
+calibration complete, deriving targets 1787438262
+STARTING cifar10 target=0.3498 1787438262
+STARTING tiny_imagenet target=0.2446 1787438262
+STARTING cifar100 target=0.344 1787438262
+LANE_DONE cifar100 1787508751
+LANE_DONE cifar10 1787509943
+LANE_DONE tiny_imagenet 1787522316

@@ -1,7 +1,7 @@
 % --- Table main ---
 \begin{table}[t]
 \centering
-\caption{Main comparison with statistical significance (50{,}000 steps, 3 seeds, mean $\pm$ std). $p$ values are paired $t$-tests vs.\ KaleidoNet across the matched seeds. With 3 seeds the test is underpowered; we report $p<0.05$ as indicative rather than confirmatory.}
+\caption{Main comparison with statistical significance (50{,}000 steps, mean $\pm$ std; per-cell seed count $n$ shown). $p$ values are paired $t$-tests vs.\ KaleidoNet over the seeds both arms ran. Where $n=3$ the test is underpowered; we report $p<0.05$ as indicative rather than confirmatory.}
 \label{tab:main_stats}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -11,12 +11,35 @@
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
   & Acc.\ (\%) & $p$ vs. ref. & Acc.\ (\%) & $p$ vs. ref. & Acc.\ (\%) & $p$ vs. ref. \\
 \midrule
-Dense ViT (reference) & $83.14\pm0.29$ & $0.042$ & $59.64\pm0.56$ & $0.201$ & $40.81\pm0.38$ & $0.068$ \\
-Magnitude + fine-tune & $80.97\pm0.15$ & $0.032$ & $57.24\pm0.23$ & $0.008$ & $38.51\pm0.10$ & $0.023$ \\
-Random mask & $81.49\pm0.30$ & $0.038$ & $57.95\pm0.48$ & $0.029$ & $38.92\pm0.13$ & $0.021$ \\
-Linear schedule & $81.82\pm0.35$ & $0.106$ & $58.44\pm0.16$ & $0.084$ & $39.44\pm0.03$ & $0.068$ \\
-Lagrangian (per-neuron) & $36.38\pm1.45$ & $<\!0.001$ & $10.45\pm0.33$ & $<\!0.001$ & $4.68\pm0.34$ & $<\!0.001$ \\
-KaleidoNet (cubic + masking + dual-rate) & $82.02\pm0.47$ & --- & $59.09\pm0.20$ & --- & $40.09\pm0.32$ & --- \\
+Unpruned MoE (reference) & $82.98\pm0.33$~{\scriptsize$(n{=}5)$} & $0.010$ & $59.55\pm0.45$~{\scriptsize$(n{=}5)$} & $0.115$ & $40.97\pm0.35$~{\scriptsize$(n{=}5)$} & $0.002$ \\
+Magnitude + fine-tune & $80.94\pm0.27$~{\scriptsize$(n{=}5)$} & $<\!0.001$ & $56.93\pm0.48$~{\scriptsize$(n{=}5)$} & $<\!0.001$ & $38.33\pm0.29$~{\scriptsize$(n{=}5)$} & $0.001$ \\
+Random mask & $81.41\pm0.24$~{\scriptsize$(n{=}5)$} & $0.005$ & $57.69\pm0.61$~{\scriptsize$(n{=}5)$} & $0.005$ & $38.97\pm0.16$~{\scriptsize$(n{=}5)$} & $<\!0.001$ \\
+Linear schedule & $81.80\pm0.26$~{\scriptsize$(n{=}5)$} & $0.068$ & $58.34\pm0.17$~{\scriptsize$(n{=}5)$} & $0.005$ & $39.54\pm0.26$~{\scriptsize$(n{=}5)$} & $0.007$ \\
+Lagrangian (per-neuron) & $35.68\pm1.58$~{\scriptsize$(n{=}5)$} & $<\!0.001$ & $10.68\pm0.39$~{\scriptsize$(n{=}5)$} & $<\!0.001$ & $4.58\pm0.29$~{\scriptsize$(n{=}5)$} & $<\!0.001$ \\
+KaleidoNet (cubic + masking + dual-rate) & $82.10\pm0.38$~{\scriptsize$(n{=}5)$} & --- & $59.13\pm0.15$~{\scriptsize$(n{=}5)$} & --- & $40.22\pm0.29$~{\scriptsize$(n{=}5)$} & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% --- Table ablation ---
+\begin{table}[t]
+\centering
+\caption{Schedule add-on ablation at convergence (50{,}000 steps, mean $\pm$ std; per-cell seed count $n$ shown). $p$ values are paired $t$-tests vs.\ KaleidoNet (full) over the seeds both arms ran.}
+\label{tab:ablation_schedule}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Method} & \multicolumn{2}{c}{\textbf{CIFAR-10}} & \multicolumn{2}{c}{\textbf{CIFAR-100}} & \multicolumn{2}{c}{\textbf{Tiny-ImageNet}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+  & Acc.\ (\%) & $p$ vs. ref. & Acc.\ (\%) & $p$ vs. ref. & Acc.\ (\%) & $p$ vs. ref. \\
+\midrule
+Cubic schedule only & --- & --- & --- & --- & --- & --- \\
+Cubic + gradient masking & --- & --- & --- & --- & --- & --- \\
+Cubic + dual-rate & $82.11\pm0.26$~{\scriptsize$(n{=}5)$} & $0.919$ & $58.97\pm0.35$~{\scriptsize$(n{=}5)$} & $0.378$ & $40.22\pm0.29$~{\scriptsize$(n{=}5)$} & --- \\
+Linear schedule & $81.80\pm0.26$~{\scriptsize$(n{=}5)$} & $0.068$ & $58.34\pm0.17$~{\scriptsize$(n{=}5)$} & $0.005$ & $39.54\pm0.26$~{\scriptsize$(n{=}5)$} & $0.007$ \\
+KaleidoNet (cubic + masking + dual-rate) & $82.10\pm0.38$~{\scriptsize$(n{=}5)$} & --- & $59.13\pm0.15$~{\scriptsize$(n{=}5)$} & --- & $40.22\pm0.29$~{\scriptsize$(n{=}5)$} & --- \\
 \bottomrule
 \end{tabular}
 \end{table}

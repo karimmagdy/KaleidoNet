@@ -1,0 +1,246 @@
+{
+  "model": "LagrangianPruning",
+  "dataset": "tiny_imagenet",
+  "seed": 5,
+  "steps": 50000,
+  "target_flops_ratio": 0.2446,
+  "final_lambda": 2.903384208679199,
+  "params": {
+    "total_params": 5537700,
+    "active_params": 1782498,
+    "dormant_params": 3755202,
+    "active_fraction": 0.32188417574083106
+  },
+  "dense_flops": 684957696,
+  "active_flops": 134921280,
+  "mask_logit_summary": [
+    {
+      "mean": -1.4461,
+      "std": 0.8716,
+      "min": -3.2451,
+      "max": 1.3456,
+      "frac_active": 0.0716
+    },
+    {
+      "mean": -0.6328,
+      "std": 1.0211,
+      "min": -2.5487,
+      "max": 1.6032,
+      "frac_active": 0.3229
+    },
+    {
+      "mean": -1.6823,
+      "std": 0.818,
+      "min": -3.5355,
+      "max": 1.075,
+      "frac_active": 0.0234
+    },
+    {
+      "mean": -0.5966,
+      "std": 1.0116,
+      "min": -2.7517,
+      "max": 1.2357,
+      "frac_active": 0.3333
+    },
+    {
+      "mean": -0.9121,
+      "std": 1.0841,
+      "min": -3.6866,
+      "max": 1.8382,
+      "frac_active": 0.2214
+    },
+    {
+      "mean": 0.0689,
+      "std": 1.0313,
+      "min": -2.2649,
+      "max": 1.673,
+      "frac_active": 0.5625
+    },
+    {
+      "mean": -1.1384,
+      "std": 1.0231,
+      "min": -3.2286,
+      "max": 1.5456,
+      "frac_active": 0.1706
+    },
+    {
+      "mean": -0.0165,
+      "std": 0.9695,
+      "min": -2.4098,
+      "max": 1.7104,
+      "frac_active": 0.5417
+    },
+    {
+      "mean": -3.1248,
+      "std": 0.6521,
+      "min": -4.4163,
+      "max": -0.0331,
+      "frac_active": 0.0
+    },
+    {
+      "mean": -1.8314,
+      "std": 0.7489,
+      "min": -3.1527,
+      "max": 0.5759,
+      "frac_active": 0.0104
+    },
+    {
+      "mean": -0.357,
+      "std": 1.0853,
+      "min": -3.0824,
+      "max": 1.7136,
+      "frac_active": 0.4102
+    },
+    {
+      "mean": 0.5661,
+      "std": 0.9569,
+      "min": -2.1357,
+      "max": 1.8481,
+      "frac_active": 0.724
+    },
+    {
+      "mean": -2.0199,
+      "std": 0.7248,
+      "min": -3.6177,
+      "max": 0.9481,
+      "frac_active": 0.0104
+    },
+    {
+      "mean": -1.1899,
+      "std": 0.9452,
+      "min": -3.2479,
+      "max": 1.0783,
+      "frac_active": 0.1458
+    },
+    {
+      "mean": -3.3837,
+      "std": 0.4673,
+      "min": -4.317,
+      "max": -0.8136,
+      "frac_active": 0.0
+    },
+    {
+      "mean": -2.2807,
+      "std": 0.5251,
+      "min": -3.5772,
+      "max": -0.564,
+      "frac_active": 0.0
+    },
+    {
+      "mean": -0.6628,
+      "std": 1.0977,
+      "min": -3.2463,
+      "max": 1.7895,
+      "frac_active": 0.3021
+    },
+    {
+      "mean": 0.3503,
+      "std": 1.0426,
+      "min": -2.1717,
+      "max": 1.8844,
+      "frac_active": 0.6354
+    },
+    {
+      "mean": -1.2556,
+      "std": 0.8587,
+      "min": -3.2129,
+      "max": 1.263,
+      "frac_active": 0.082
+    },
+    {
+      "mean": -0.195,
+      "std": 0.9311,
+      "min": -2.6265,
+      "max": 1.7829,
+      "frac_active": 0.4323
+    },
+    {
+      "mean": -3.015,
+      "std": 0.4828,
+      "min": -4.028,
+      "max": -1.2714,
+      "frac_active": 0.0
+    },
+    {
+      "mean": -2.0954,
+      "std": 0.551,
+      "min": -3.1974,
+      "max": -0.6332,
+      "frac_active": 0.0
+    },
+    {
+      "mean": -1.2541,
+      "std": 0.9871,
+      "min": -3.4851,
+      "max": 1.6148,
+      "frac_active": 0.1484
+    },
+    {
+      "mean": -0.2033,
+      "std": 1.0895,
+      "min": -2.7925,
+      "max": 1.7086,
+      "frac_active": 0.4583
+    },
+    {
+      "mean": -0.4321,
+      "std": 1.1245,
+      "min": -3.3767,
+      "max": 1.9898,
+      "frac_active": 0.3737
+    },
+    {
+      "mean": 0.5912,
+      "std": 1.0126,
+      "min": -2.6114,
+      "max": 1.9624,
+      "frac_active": 0.7396
+    },
+    {
+      "mean": -2.6144,
+      "std": 0.2971,
+      "min": -3.5124,
+      "max": -1.6786,
+      "frac_active": 0.0
+    },
+    {
+      "mean": -2.2451,
+      "std": 0.3303,
+      "min": -3.0708,
+      "max": -1.5115,
+      "frac_active": 0.0
+    },
+    {
+      "mean": -1.4791,
+      "std": 0.7553,
+      "min": -3.1735,
+      "max": 1.1344,
+      "frac_active": 0.0273
+    },
+    {
+      "mean": -0.8626,
+      "std": 0.9014,
+      "min": -2.5911,
+      "max": 1.2098,
+      "frac_active": 0.2135
+    },
+    {
+      "mean": -2.1059,
+      "std": 0.6505,
+      "min": -3.5952,
+      "max": 0.3119,
+      "frac_active": 0.0039
+    },
+    {
+      "mean": -1.1185,
+      "std": 0.8935,
+      "min": -3.0205,
+      "max": 0.941,
+      "frac_active": 0.1562
+    }
+  ],
+  "curve_file": "/home/sweilam/Research/KaleidoNet/results/convergence/curves/b1_lagrangian_tiny_imagenet_seed5.csv",
+  "mask_dist_file": "/home/sweilam/Research/KaleidoNet/results/convergence/curves/b1_lagrangian_tiny_imagenet_seed5_mask_dist.csv",
+  "val_loss": 4.868320283508301,
+  "val_accuracy": 0.048
+}

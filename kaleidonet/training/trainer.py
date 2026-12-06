@@ -35,6 +35,13 @@ def set_seed(seed: int) -> None:
     torch.manual_seed(seed)
     if torch.cuda.is_available():
         torch.cuda.manual_seed_all(seed)
+        # Seeding alone does not make cuDNN reproducible: it is free to pick a
+        # nondeterministic conv algorithm, and did — two identical CIFAR-10 runs
+        # diverged while Tiny-ImageNet (a shape where it happened to choose a
+        # deterministic kernel) did not. Pin both so seed-to-seed spread is
+        # seed variance and nothing else.
+        torch.backends.cudnn.deterministic = True
+        torch.backends.cudnn.benchmark = False
     # NumPy is optional — only seed if imported
     try:
         import numpy as np

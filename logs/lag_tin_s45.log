@@ -1,0 +1,1311 @@
+============================================================
+KaleidoNet Convergence Training
+  Methods:  ['lagrangian']
+  Datasets: ['tiny_imagenet']
+  Seeds:    [4, 5]
+  Steps:    50000
+  Total runs: 2
+  Results dir: /home/sweilam/Research/KaleidoNet/results/convergence
+============================================================
+
+============================================================
+  Lagrangian Pruning | tiny_imagenet | seed=4 | 50000 steps
+============================================================
+  Dense FLOPs:   684,957,696
+  Target ratio:  50%
+Step      0 | loss=5.4886 | task=5.4874 | flops_frac=62.25% | lambda=0.0112 | 0.7 steps/s
+Step    100 | loss=5.5019 | task=5.4883 | flops_frac=60.77% | lambda=0.1276 | 4.7 steps/s
+Step    200 | loss=5.4100 | task=5.3914 | flops_frac=58.36% | lambda=0.2235 | 4.8 steps/s
+Step    300 | loss=5.3491 | task=5.3325 | flops_frac=55.67% | lambda=0.2936 | 4.9 steps/s
+Step    400 | loss=5.2947 | task=5.2849 | flops_frac=52.91% | lambda=0.3364 | 4.6 steps/s
+Step    500 | loss=5.3686 | task=5.3678 | flops_frac=50.23% | lambda=0.3518 | 4.7 steps/s
+  [EVAL] val_loss=5.3969 | val_acc=0.0046
+Step    600 | loss=5.3716 | task=5.3716 | flops_frac=49.77% | lambda=0.3500 | 4.1 steps/s
+Step    700 | loss=5.3790 | task=5.3790 | flops_frac=49.78% | lambda=0.3477 | 4.2 steps/s
+Step    800 | loss=5.4861 | task=5.4861 | flops_frac=49.79% | lambda=0.3456 | 4.2 steps/s
+Step    900 | loss=5.3260 | task=5.3260 | flops_frac=49.80% | lambda=0.3435 | 4.3 steps/s
+Step   1000 | loss=5.4530 | task=5.4530 | flops_frac=49.80% | lambda=0.3415 | 4.4 steps/s
+  [EVAL] val_loss=5.3721 | val_acc=0.0063
+Step   1100 | loss=5.3901 | task=5.3901 | flops_frac=49.81% | lambda=0.3395 | 4.1 steps/s
+Step   1200 | loss=5.3718 | task=5.3718 | flops_frac=49.81% | lambda=0.3376 | 4.1 steps/s
+Step   1300 | loss=5.4768 | task=5.4768 | flops_frac=49.82% | lambda=0.3358 | 4.2 steps/s
+Step   1400 | loss=5.3272 | task=5.3272 | flops_frac=49.82% | lambda=0.3340 | 4.2 steps/s
+Step   1500 | loss=5.4261 | task=5.4261 | flops_frac=49.83% | lambda=0.3322 | 4.3 steps/s
+  [EVAL] val_loss=5.3533 | val_acc=0.0075
+Step   1600 | loss=5.4942 | task=5.4942 | flops_frac=49.83% | lambda=0.3305 | 4.1 steps/s
+Step   1700 | loss=5.3317 | task=5.3317 | flops_frac=49.84% | lambda=0.3289 | 4.2 steps/s
+Step   1800 | loss=5.3138 | task=5.3138 | flops_frac=49.84% | lambda=0.3273 | 4.2 steps/s
+Step   1900 | loss=5.4059 | task=5.4059 | flops_frac=49.84% | lambda=0.3257 | 4.3 steps/s
+Step   2000 | loss=5.4208 | task=5.4208 | flops_frac=49.85% | lambda=0.3241 | 4.4 steps/s
+  [EVAL] val_loss=5.3470 | val_acc=0.0076
+Step   2100 | loss=5.3611 | task=5.3611 | flops_frac=49.85% | lambda=0.3226 | 4.2 steps/s
+Step   2200 | loss=5.4362 | task=5.4362 | flops_frac=49.85% | lambda=0.3211 | 4.3 steps/s
+Step   2300 | loss=5.3310 | task=5.3310 | flops_frac=49.85% | lambda=0.3196 | 4.3 steps/s
+Step   2400 | loss=5.3355 | task=5.3355 | flops_frac=49.85% | lambda=0.3181 | 4.4 steps/s
+Step   2500 | loss=5.3656 | task=5.3656 | flops_frac=49.86% | lambda=0.3167 | 4.4 steps/s
+  [EVAL] val_loss=5.3440 | val_acc=0.0079
+Step   2600 | loss=5.4271 | task=5.4271 | flops_frac=49.86% | lambda=0.3152 | 4.3 steps/s
+Step   2700 | loss=5.3482 | task=5.3482 | flops_frac=49.86% | lambda=0.3138 | 4.4 steps/s
+Step   2800 | loss=5.3023 | task=5.3023 | flops_frac=49.86% | lambda=0.3124 | 4.4 steps/s
+Step   2900 | loss=5.4066 | task=5.4066 | flops_frac=49.86% | lambda=0.3109 | 4.4 steps/s
+Step   3000 | loss=5.3300 | task=5.3300 | flops_frac=49.86% | lambda=0.3095 | 4.5 steps/s
+  [EVAL] val_loss=5.3409 | val_acc=0.0073
+Step   3100 | loss=5.4473 | task=5.4473 | flops_frac=49.86% | lambda=0.3081 | 4.4 steps/s
+Step   3200 | loss=5.5052 | task=5.5052 | flops_frac=49.87% | lambda=0.3068 | 4.4 steps/s
+Step   3300 | loss=5.3123 | task=5.3123 | flops_frac=49.87% | lambda=0.3054 | 4.4 steps/s
+Step   3400 | loss=5.4487 | task=5.4487 | flops_frac=49.87% | lambda=0.3041 | 4.5 steps/s
+Step   3500 | loss=5.4274 | task=5.4274 | flops_frac=49.87% | lambda=0.3028 | 4.5 steps/s
+  [EVAL] val_loss=5.3405 | val_acc=0.0070
+Step   3600 | loss=5.4836 | task=5.4836 | flops_frac=49.87% | lambda=0.3015 | 4.4 steps/s
+Step   3700 | loss=5.4698 | task=5.4698 | flops_frac=49.88% | lambda=0.3003 | 4.4 steps/s
+Step   3800 | loss=5.3236 | task=5.3236 | flops_frac=49.88% | lambda=0.2990 | 4.5 steps/s
+Step   3900 | loss=5.4530 | task=5.4530 | flops_frac=49.88% | lambda=0.2978 | 4.5 steps/s
+Step   4000 | loss=5.4489 | task=5.4489 | flops_frac=49.88% | lambda=0.2967 | 4.5 steps/s
+  [EVAL] val_loss=5.3399 | val_acc=0.0070
+Step   4100 | loss=5.3533 | task=5.3533 | flops_frac=49.89% | lambda=0.2955 | 4.4 steps/s
+Step   4200 | loss=5.4385 | task=5.4385 | flops_frac=49.89% | lambda=0.2944 | 4.5 steps/s
+Step   4300 | loss=5.3582 | task=5.3582 | flops_frac=49.90% | lambda=0.2934 | 4.5 steps/s
+Step   4400 | loss=5.3643 | task=5.3643 | flops_frac=49.91% | lambda=0.2924 | 4.5 steps/s
+Step   4500 | loss=5.2924 | task=5.2924 | flops_frac=49.91% | lambda=0.2915 | 4.5 steps/s
+  [EVAL] val_loss=5.3386 | val_acc=0.0067
+Step   4600 | loss=5.3761 | task=5.3761 | flops_frac=49.92% | lambda=0.2906 | 4.5 steps/s
+Step   4700 | loss=5.4018 | task=5.4018 | flops_frac=49.93% | lambda=0.2899 | 4.5 steps/s
+Step   4800 | loss=5.4127 | task=5.4127 | flops_frac=49.93% | lambda=0.2892 | 4.5 steps/s
+Step   4900 | loss=5.3091 | task=5.3091 | flops_frac=49.94% | lambda=0.2886 | 4.5 steps/s
+Step   5000 | loss=5.3721 | task=5.3721 | flops_frac=49.95% | lambda=0.2880 | 4.6 steps/s
+  [EVAL] val_loss=5.3361 | val_acc=0.0081
+Step   5100 | loss=5.4360 | task=5.4360 | flops_frac=49.96% | lambda=0.2876 | 4.5 steps/s
+Step   5200 | loss=5.3523 | task=5.3523 | flops_frac=49.97% | lambda=0.2873 | 4.5 steps/s
+Step   5300 | loss=5.4380 | task=5.4380 | flops_frac=49.98% | lambda=0.2871 | 4.5 steps/s
+Step   5400 | loss=5.4547 | task=5.4547 | flops_frac=50.00% | lambda=0.2870 | 4.6 steps/s
+Step   5500 | loss=5.4409 | task=5.4409 | flops_frac=49.87% | lambda=0.2860 | 4.6 steps/s
+  [EVAL] val_loss=5.3341 | val_acc=0.0075
+Step   5600 | loss=5.3629 | task=5.3629 | flops_frac=49.89% | lambda=0.2848 | 4.5 steps/s
+Step   5700 | loss=5.4190 | task=5.4190 | flops_frac=49.90% | lambda=0.2837 | 4.5 steps/s
+Step   5800 | loss=5.3636 | task=5.3636 | flops_frac=49.91% | lambda=0.2828 | 4.6 steps/s
+Step   5900 | loss=5.4669 | task=5.4669 | flops_frac=49.93% | lambda=0.2820 | 4.6 steps/s
+Step   6000 | loss=5.4165 | task=5.4165 | flops_frac=49.94% | lambda=0.2814 | 4.6 steps/s
+  [EVAL] val_loss=5.3326 | val_acc=0.0068
+Step   6100 | loss=5.3950 | task=5.3950 | flops_frac=49.96% | lambda=0.2809 | 4.5 steps/s
+Step   6200 | loss=5.3690 | task=5.3690 | flops_frac=49.98% | lambda=0.2806 | 4.5 steps/s
+Step   6300 | loss=5.3821 | task=5.3821 | flops_frac=49.99% | lambda=0.2804 | 4.6 steps/s
+Step   6400 | loss=5.2956 | task=5.2956 | flops_frac=49.89% | lambda=0.2797 | 4.6 steps/s
+Step   6500 | loss=5.4294 | task=5.4294 | flops_frac=49.90% | lambda=0.2787 | 4.6 steps/s
+  [EVAL] val_loss=5.3309 | val_acc=0.0067
+Step   6600 | loss=5.3714 | task=5.3714 | flops_frac=49.92% | lambda=0.2778 | 4.5 steps/s
+Step   6700 | loss=5.3500 | task=5.3500 | flops_frac=49.95% | lambda=0.2772 | 4.6 steps/s
+Step   6800 | loss=5.2499 | task=5.2499 | flops_frac=49.97% | lambda=0.2767 | 4.6 steps/s
+Step   6900 | loss=5.2828 | task=5.2828 | flops_frac=49.99% | lambda=0.2765 | 4.6 steps/s
+Step   7000 | loss=5.4163 | task=5.4163 | flops_frac=49.88% | lambda=0.2761 | 4.6 steps/s
+  [EVAL] val_loss=5.3290 | val_acc=0.0062
+Step   7100 | loss=5.3966 | task=5.3966 | flops_frac=49.90% | lambda=0.2749 | 4.5 steps/s
+Step   7200 | loss=5.4661 | task=5.4661 | flops_frac=49.92% | lambda=0.2741 | 4.6 steps/s
+Step   7300 | loss=5.3260 | task=5.3260 | flops_frac=49.95% | lambda=0.2734 | 4.6 steps/s
+Step   7400 | loss=5.4990 | task=5.4990 | flops_frac=49.97% | lambda=0.2730 | 4.6 steps/s
+Step   7500 | loss=5.4169 | task=5.4169 | flops_frac=49.97% | lambda=0.2729 | 4.6 steps/s
+  [EVAL] val_loss=5.3271 | val_acc=0.0061
+Step   7600 | loss=5.4959 | task=5.4959 | flops_frac=49.90% | lambda=0.2719 | 4.6 steps/s
+Step   7700 | loss=5.3165 | task=5.3165 | flops_frac=49.93% | lambda=0.2710 | 4.6 steps/s
+Step   7800 | loss=5.4151 | task=5.4151 | flops_frac=49.96% | lambda=0.2704 | 4.6 steps/s
+Step   7900 | loss=5.2896 | task=5.2896 | flops_frac=49.99% | lambda=0.2702 | 4.6 steps/s
+Step   8000 | loss=5.2903 | task=5.2903 | flops_frac=49.89% | lambda=0.2695 | 4.6 steps/s
+  [EVAL] val_loss=5.3248 | val_acc=0.0063
+Step   8100 | loss=5.4130 | task=5.4130 | flops_frac=49.92% | lambda=0.2686 | 4.6 steps/s
+Step   8200 | loss=5.4894 | task=5.4894 | flops_frac=49.96% | lambda=0.2680 | 4.6 steps/s
+Step   8300 | loss=5.3567 | task=5.3567 | flops_frac=49.99% | lambda=0.2678 | 4.6 steps/s
+Step   8400 | loss=5.3509 | task=5.3509 | flops_frac=49.91% | lambda=0.2671 | 4.6 steps/s
+Step   8500 | loss=5.3301 | task=5.3301 | flops_frac=49.94% | lambda=0.2663 | 4.6 steps/s
+  [EVAL] val_loss=5.3220 | val_acc=0.0069
+Step   8600 | loss=5.3476 | task=5.3476 | flops_frac=49.98% | lambda=0.2659 | 4.6 steps/s
+Step   8700 | loss=5.2604 | task=5.2604 | flops_frac=49.91% | lambda=0.2657 | 4.6 steps/s
+Step   8800 | loss=5.4588 | task=5.4588 | flops_frac=49.93% | lambda=0.2648 | 4.6 steps/s
+Step   8900 | loss=5.3921 | task=5.3921 | flops_frac=49.96% | lambda=0.2642 | 4.6 steps/s
+Step   9000 | loss=5.3983 | task=5.3983 | flops_frac=50.00% | lambda=0.2640 | 4.6 steps/s
+  [EVAL] val_loss=5.3189 | val_acc=0.0072
+Step   9100 | loss=5.3328 | task=5.3328 | flops_frac=49.92% | lambda=0.2632 | 4.6 steps/s
+Step   9200 | loss=5.3610 | task=5.3610 | flops_frac=49.96% | lambda=0.2626 | 4.6 steps/s
+Step   9300 | loss=5.3641 | task=5.3641 | flops_frac=49.97% | lambda=0.2624 | 4.6 steps/s
+Step   9400 | loss=5.4067 | task=5.4067 | flops_frac=49.93% | lambda=0.2616 | 4.6 steps/s
+Step   9500 | loss=5.4378 | task=5.4378 | flops_frac=49.97% | lambda=0.2611 | 4.6 steps/s
+  [EVAL] val_loss=5.3158 | val_acc=0.0069
+Step   9600 | loss=5.4041 | task=5.4041 | flops_frac=49.91% | lambda=0.2608 | 4.6 steps/s
+Step   9700 | loss=5.2873 | task=5.2873 | flops_frac=49.95% | lambda=0.2601 | 4.6 steps/s
+Step   9800 | loss=5.3435 | task=5.3435 | flops_frac=49.99% | lambda=0.2598 | 4.6 steps/s
+Step   9900 | loss=5.2684 | task=5.2684 | flops_frac=49.94% | lambda=0.2592 | 4.6 steps/s
+Step  10000 | loss=5.4481 | task=5.4481 | flops_frac=49.98% | lambda=0.2588 | 4.6 steps/s
+  [EVAL] val_loss=5.3123 | val_acc=0.0066
+Step  10100 | loss=5.2755 | task=5.2755 | flops_frac=49.92% | lambda=0.2584 | 4.6 steps/s
+Step  10200 | loss=5.2843 | task=5.2843 | flops_frac=49.97% | lambda=0.2579 | 4.6 steps/s
+Step  10300 | loss=5.3909 | task=5.3909 | flops_frac=49.92% | lambda=0.2576 | 4.6 steps/s
+Step  10400 | loss=5.4071 | task=5.4071 | flops_frac=49.96% | lambda=0.2570 | 4.6 steps/s
+Step  10500 | loss=5.2926 | task=5.2926 | flops_frac=49.93% | lambda=0.2567 | 4.6 steps/s
+  [EVAL] val_loss=5.3085 | val_acc=0.0074
+Step  10600 | loss=5.3557 | task=5.3557 | flops_frac=49.96% | lambda=0.2562 | 4.6 steps/s
+Step  10700 | loss=5.3133 | task=5.3133 | flops_frac=49.93% | lambda=0.2559 | 4.6 steps/s
+Step  10800 | loss=5.3493 | task=5.3493 | flops_frac=49.97% | lambda=0.2553 | 4.6 steps/s
+Step  10900 | loss=5.3091 | task=5.3091 | flops_frac=49.93% | lambda=0.2550 | 4.6 steps/s
+Step  11000 | loss=5.2974 | task=5.2974 | flops_frac=49.98% | lambda=0.2546 | 4.6 steps/s
+  [EVAL] val_loss=5.3044 | val_acc=0.0082
+Step  11100 | loss=5.3536 | task=5.3536 | flops_frac=49.94% | lambda=0.2542 | 4.6 steps/s
+Step  11200 | loss=5.3620 | task=5.3620 | flops_frac=49.99% | lambda=0.2539 | 4.6 steps/s
+Step  11300 | loss=5.2790 | task=5.2790 | flops_frac=49.95% | lambda=0.2533 | 4.6 steps/s
+Step  11400 | loss=5.3123 | task=5.3123 | flops_frac=50.00% | lambda=0.2531 | 4.6 steps/s
+Step  11500 | loss=5.3022 | task=5.3022 | flops_frac=49.97% | lambda=0.2525 | 4.6 steps/s
+  [EVAL] val_loss=5.3002 | val_acc=0.0084
+Step  11600 | loss=5.3022 | task=5.3022 | flops_frac=49.94% | lambda=0.2522 | 4.6 steps/s
+Step  11700 | loss=5.2479 | task=5.2479 | flops_frac=49.99% | lambda=0.2519 | 4.6 steps/s
+Step  11800 | loss=5.3371 | task=5.3371 | flops_frac=49.96% | lambda=0.2515 | 4.6 steps/s
+Step  11900 | loss=5.3449 | task=5.3449 | flops_frac=49.94% | lambda=0.2512 | 4.6 steps/s
+Step  12000 | loss=5.2688 | task=5.2688 | flops_frac=49.99% | lambda=0.2508 | 4.6 steps/s
+  [EVAL] val_loss=5.2961 | val_acc=0.0077
+Step  12100 | loss=5.3410 | task=5.3410 | flops_frac=49.95% | lambda=0.2503 | 4.6 steps/s
+Step  12200 | loss=5.3076 | task=5.3076 | flops_frac=49.95% | lambda=0.2501 | 4.6 steps/s
+Step  12300 | loss=5.2758 | task=5.2758 | flops_frac=49.99% | lambda=0.2497 | 4.6 steps/s
+Step  12400 | loss=5.2730 | task=5.2730 | flops_frac=49.96% | lambda=0.2493 | 4.6 steps/s
+Step  12500 | loss=5.3403 | task=5.3403 | flops_frac=49.95% | lambda=0.2490 | 4.6 steps/s
+  [EVAL] val_loss=5.2920 | val_acc=0.0088
+Step  12600 | loss=5.3123 | task=5.3123 | flops_frac=49.96% | lambda=0.2488 | 4.6 steps/s
+Step  12700 | loss=5.3270 | task=5.3270 | flops_frac=49.99% | lambda=0.2484 | 4.6 steps/s
+Step  12800 | loss=5.3304 | task=5.3304 | flops_frac=49.97% | lambda=0.2480 | 4.6 steps/s
+Step  12900 | loss=5.3529 | task=5.3529 | flops_frac=49.95% | lambda=0.2477 | 4.6 steps/s
+Step  13000 | loss=5.3588 | task=5.3588 | flops_frac=49.95% | lambda=0.2474 | 4.6 steps/s
+  [EVAL] val_loss=5.2863 | val_acc=0.0090
+Step  13100 | loss=5.3635 | task=5.3635 | flops_frac=49.97% | lambda=0.2472 | 4.6 steps/s
+Step  13200 | loss=5.2845 | task=5.2845 | flops_frac=49.99% | lambda=0.2468 | 4.6 steps/s
+Step  13300 | loss=5.2906 | task=5.2906 | flops_frac=49.98% | lambda=0.2465 | 4.6 steps/s
+Step  13400 | loss=5.2818 | task=5.2818 | flops_frac=49.97% | lambda=0.2461 | 4.6 steps/s
+Step  13500 | loss=5.2631 | task=5.2631 | flops_frac=49.95% | lambda=0.2459 | 4.6 steps/s
+  [EVAL] val_loss=5.2818 | val_acc=0.0089
+Step  13600 | loss=5.3443 | task=5.3443 | flops_frac=49.95% | lambda=0.2456 | 4.6 steps/s
+Step  13700 | loss=5.2616 | task=5.2616 | flops_frac=49.99% | lambda=0.2452 | 4.6 steps/s
+Step  13800 | loss=5.3168 | task=5.3168 | flops_frac=49.98% | lambda=0.2449 | 4.6 steps/s
+Step  13900 | loss=5.3064 | task=5.3064 | flops_frac=49.97% | lambda=0.2446 | 4.6 steps/s
+Step  14000 | loss=5.2786 | task=5.2786 | flops_frac=49.97% | lambda=0.2443 | 4.6 steps/s
+  [EVAL] val_loss=5.2776 | val_acc=0.0090
+Step  14100 | loss=5.3760 | task=5.3760 | flops_frac=49.96% | lambda=0.2441 | 4.6 steps/s
+Step  14200 | loss=5.3219 | task=5.3219 | flops_frac=49.96% | lambda=0.2438 | 4.6 steps/s
+Step  14300 | loss=5.3371 | task=5.3371 | flops_frac=49.95% | lambda=0.2435 | 4.6 steps/s
+Step  14400 | loss=5.2722 | task=5.2722 | flops_frac=49.95% | lambda=0.2432 | 4.6 steps/s
+Step  14500 | loss=5.3144 | task=5.3144 | flops_frac=49.95% | lambda=0.2430 | 4.7 steps/s
+  [EVAL] val_loss=5.2732 | val_acc=0.0089
+Step  14600 | loss=5.2556 | task=5.2556 | flops_frac=49.98% | lambda=0.2427 | 4.6 steps/s
+Step  14700 | loss=5.3042 | task=5.3042 | flops_frac=50.00% | lambda=0.2424 | 4.6 steps/s
+Step  14800 | loss=5.2893 | task=5.2893 | flops_frac=50.00% | lambda=0.2422 | 4.6 steps/s
+Step  14900 | loss=5.2722 | task=5.2722 | flops_frac=50.00% | lambda=0.2419 | 4.6 steps/s
+Step  15000 | loss=5.2536 | task=5.2536 | flops_frac=50.00% | lambda=0.2417 | 4.6 steps/s
+  [EVAL] val_loss=5.2687 | val_acc=0.0086
+Step  15100 | loss=5.2980 | task=5.2980 | flops_frac=49.99% | lambda=0.2414 | 4.6 steps/s
+Step  15200 | loss=5.3073 | task=5.3073 | flops_frac=49.99% | lambda=0.2412 | 4.6 steps/s
+Step  15300 | loss=5.2765 | task=5.2765 | flops_frac=50.00% | lambda=0.2409 | 4.6 steps/s
+Step  15400 | loss=5.2314 | task=5.2314 | flops_frac=50.00% | lambda=0.2406 | 4.6 steps/s
+Step  15500 | loss=5.2982 | task=5.2982 | flops_frac=49.98% | lambda=0.2404 | 4.6 steps/s
+  [EVAL] val_loss=5.2643 | val_acc=0.0091
+Step  15600 | loss=5.2752 | task=5.2752 | flops_frac=50.00% | lambda=0.2402 | 4.6 steps/s
+Step  15700 | loss=5.3678 | task=5.3678 | flops_frac=50.00% | lambda=0.2399 | 4.6 steps/s
+Step  15800 | loss=5.2668 | task=5.2668 | flops_frac=49.97% | lambda=0.2397 | 4.6 steps/s
+Step  15900 | loss=5.2754 | task=5.2754 | flops_frac=49.96% | lambda=0.2394 | 4.6 steps/s
+Step  16000 | loss=5.2580 | task=5.2580 | flops_frac=49.96% | lambda=0.2392 | 4.7 steps/s
+  [EVAL] val_loss=5.2598 | val_acc=0.0094
+Step  16100 | loss=5.2983 | task=5.2983 | flops_frac=49.97% | lambda=0.2389 | 4.6 steps/s
+Step  16200 | loss=5.3155 | task=5.3155 | flops_frac=49.98% | lambda=0.2387 | 4.6 steps/s
+Step  16300 | loss=5.3300 | task=5.3300 | flops_frac=49.98% | lambda=0.2385 | 4.6 steps/s
+Step  16400 | loss=5.2521 | task=5.2521 | flops_frac=49.99% | lambda=0.2383 | 4.6 steps/s
+Step  16500 | loss=5.3186 | task=5.3186 | flops_frac=49.97% | lambda=0.2381 | 4.7 steps/s
+  [EVAL] val_loss=5.2552 | val_acc=0.0100
+Step  16600 | loss=5.2717 | task=5.2717 | flops_frac=49.97% | lambda=0.2379 | 4.6 steps/s
+Step  16700 | loss=5.2546 | task=5.2546 | flops_frac=49.97% | lambda=0.2376 | 4.6 steps/s
+Step  16800 | loss=5.1842 | task=5.1842 | flops_frac=49.98% | lambda=0.2374 | 4.6 steps/s
+Step  16900 | loss=5.2983 | task=5.2983 | flops_frac=49.99% | lambda=0.2372 | 4.6 steps/s
+Step  17000 | loss=5.3198 | task=5.3198 | flops_frac=49.97% | lambda=0.2371 | 4.7 steps/s
+  [EVAL] val_loss=5.2504 | val_acc=0.0107
+Step  17100 | loss=5.2863 | task=5.2863 | flops_frac=49.97% | lambda=0.2368 | 4.6 steps/s
+Step  17200 | loss=5.2509 | task=5.2509 | flops_frac=49.99% | lambda=0.2366 | 4.6 steps/s
+Step  17300 | loss=5.2738 | task=5.2738 | flops_frac=50.00% | lambda=0.2364 | 4.6 steps/s
+Step  17400 | loss=5.2228 | task=5.2228 | flops_frac=49.97% | lambda=0.2362 | 4.7 steps/s
+Step  17500 | loss=5.3226 | task=5.3226 | flops_frac=49.97% | lambda=0.2360 | 4.7 steps/s
+  [EVAL] val_loss=5.2446 | val_acc=0.0103
+Step  17600 | loss=5.2600 | task=5.2600 | flops_frac=49.99% | lambda=0.2358 | 4.6 steps/s
+Step  17700 | loss=5.2089 | task=5.2089 | flops_frac=49.98% | lambda=0.2357 | 4.6 steps/s
+Step  17800 | loss=5.2350 | task=5.2350 | flops_frac=49.98% | lambda=0.2354 | 4.6 steps/s
+Step  17900 | loss=5.3192 | task=5.3192 | flops_frac=50.00% | lambda=0.2353 | 4.7 steps/s
+Step  18000 | loss=5.2933 | task=5.2933 | flops_frac=49.97% | lambda=0.2351 | 4.7 steps/s
+  [EVAL] val_loss=5.2400 | val_acc=0.0109
+Step  18100 | loss=5.1842 | task=5.1842 | flops_frac=49.99% | lambda=0.2349 | 4.6 steps/s
+Step  18200 | loss=5.2722 | task=5.2722 | flops_frac=49.97% | lambda=0.2348 | 4.6 steps/s
+Step  18300 | loss=5.2462 | task=5.2462 | flops_frac=49.98% | lambda=0.2346 | 4.7 steps/s
+Step  18400 | loss=5.2966 | task=5.2966 | flops_frac=50.00% | lambda=0.2344 | 4.7 steps/s
+Step  18500 | loss=5.2472 | task=5.2472 | flops_frac=49.97% | lambda=0.2342 | 4.7 steps/s
+  [EVAL] val_loss=5.2346 | val_acc=0.0120
+Step  18600 | loss=5.2663 | task=5.2663 | flops_frac=49.98% | lambda=0.2340 | 4.6 steps/s
+Step  18700 | loss=5.1868 | task=5.1868 | flops_frac=49.98% | lambda=0.2339 | 4.7 steps/s
+Step  18800 | loss=5.3113 | task=5.3113 | flops_frac=49.98% | lambda=0.2337 | 4.7 steps/s
+Step  18900 | loss=5.2261 | task=5.2261 | flops_frac=49.98% | lambda=0.2335 | 4.7 steps/s
+Step  19000 | loss=5.2929 | task=5.2929 | flops_frac=49.99% | lambda=0.2334 | 4.7 steps/s
+  [EVAL] val_loss=5.2288 | val_acc=0.0125
+Step  19100 | loss=5.1715 | task=5.1715 | flops_frac=49.97% | lambda=0.2332 | 4.6 steps/s
+Step  19200 | loss=5.2909 | task=5.2909 | flops_frac=49.98% | lambda=0.2330 | 4.7 steps/s
+Step  19300 | loss=5.2445 | task=5.2445 | flops_frac=49.97% | lambda=0.2329 | 4.7 steps/s
+Step  19400 | loss=5.1820 | task=5.1820 | flops_frac=49.99% | lambda=0.2327 | 4.7 steps/s
+Step  19500 | loss=5.1978 | task=5.1978 | flops_frac=49.97% | lambda=0.2326 | 4.7 steps/s
+  [EVAL] val_loss=5.2232 | val_acc=0.0128
+Step  19600 | loss=5.2392 | task=5.2392 | flops_frac=50.00% | lambda=0.2324 | 4.6 steps/s
+Step  19700 | loss=5.2213 | task=5.2213 | flops_frac=49.99% | lambda=0.2323 | 4.7 steps/s
+Step  19800 | loss=5.1756 | task=5.1756 | flops_frac=49.98% | lambda=0.2321 | 4.7 steps/s
+Step  19900 | loss=5.3065 | task=5.3065 | flops_frac=49.99% | lambda=0.2319 | 4.7 steps/s
+Step  20000 | loss=5.2590 | task=5.2590 | flops_frac=49.98% | lambda=0.2318 | 4.7 steps/s
+  [EVAL] val_loss=5.2175 | val_acc=0.0137
+Step  20100 | loss=5.2308 | task=5.2308 | flops_frac=49.99% | lambda=0.2317 | 4.7 steps/s
+Step  20200 | loss=5.2043 | task=5.2043 | flops_frac=50.00% | lambda=0.2315 | 4.7 steps/s
+Step  20300 | loss=5.1939 | task=5.1939 | flops_frac=49.98% | lambda=0.2314 | 4.7 steps/s
+Step  20400 | loss=5.2238 | task=5.2238 | flops_frac=49.98% | lambda=0.2312 | 4.7 steps/s
+Step  20500 | loss=5.1936 | task=5.1936 | flops_frac=49.98% | lambda=0.2311 | 4.7 steps/s
+  [EVAL] val_loss=5.2121 | val_acc=0.0147
+Step  20600 | loss=5.2234 | task=5.2234 | flops_frac=49.99% | lambda=0.2310 | 4.7 steps/s
+Step  20700 | loss=5.1835 | task=5.1835 | flops_frac=49.99% | lambda=0.2308 | 4.7 steps/s
+Step  20800 | loss=5.1945 | task=5.1945 | flops_frac=49.99% | lambda=0.2307 | 4.7 steps/s
+Step  20900 | loss=5.1970 | task=5.1970 | flops_frac=49.98% | lambda=0.2306 | 4.7 steps/s
+Step  21000 | loss=5.2079 | task=5.2079 | flops_frac=49.98% | lambda=0.2305 | 4.7 steps/s
+  [EVAL] val_loss=5.2039 | val_acc=0.0154
+Step  21100 | loss=5.2097 | task=5.2097 | flops_frac=49.98% | lambda=0.2304 | 4.7 steps/s
+Step  21200 | loss=5.2665 | task=5.2665 | flops_frac=49.98% | lambda=0.2302 | 4.7 steps/s
+Step  21300 | loss=5.2039 | task=5.2039 | flops_frac=49.98% | lambda=0.2301 | 4.7 steps/s
+Step  21400 | loss=5.2103 | task=5.2103 | flops_frac=49.98% | lambda=0.2300 | 4.7 steps/s
+Step  21500 | loss=5.1883 | task=5.1883 | flops_frac=49.98% | lambda=0.2299 | 4.7 steps/s
+  [EVAL] val_loss=5.1972 | val_acc=0.0166
+Step  21600 | loss=5.1815 | task=5.1815 | flops_frac=49.99% | lambda=0.2298 | 4.7 steps/s
+Step  21700 | loss=5.2246 | task=5.2246 | flops_frac=49.99% | lambda=0.2297 | 4.7 steps/s
+Step  21800 | loss=5.2657 | task=5.2657 | flops_frac=49.98% | lambda=0.2295 | 4.7 steps/s
+Step  21900 | loss=5.1896 | task=5.1896 | flops_frac=49.99% | lambda=0.2294 | 4.7 steps/s
+Step  22000 | loss=5.1463 | task=5.1463 | flops_frac=49.98% | lambda=0.2293 | 4.7 steps/s
+  [EVAL] val_loss=5.1908 | val_acc=0.0176
+Step  22100 | loss=5.1178 | task=5.1178 | flops_frac=49.98% | lambda=0.2292 | 4.7 steps/s
+Step  22200 | loss=5.1927 | task=5.1927 | flops_frac=49.98% | lambda=0.2291 | 4.7 steps/s
+Step  22300 | loss=5.1697 | task=5.1697 | flops_frac=49.99% | lambda=0.2290 | 4.7 steps/s
+Step  22400 | loss=5.1733 | task=5.1733 | flops_frac=49.99% | lambda=0.2289 | 4.7 steps/s
+Step  22500 | loss=5.1930 | task=5.1930 | flops_frac=50.00% | lambda=0.2288 | 4.7 steps/s
+  [EVAL] val_loss=5.1833 | val_acc=0.0185
+Step  22600 | loss=5.2789 | task=5.2789 | flops_frac=49.99% | lambda=0.2287 | 4.7 steps/s
+Step  22700 | loss=5.2296 | task=5.2296 | flops_frac=49.98% | lambda=0.2286 | 4.7 steps/s
+Step  22800 | loss=5.2168 | task=5.2168 | flops_frac=49.99% | lambda=0.2285 | 4.7 steps/s
+Step  22900 | loss=5.2383 | task=5.2383 | flops_frac=50.00% | lambda=0.2284 | 4.7 steps/s
+Step  23000 | loss=5.1992 | task=5.1992 | flops_frac=49.99% | lambda=0.2283 | 4.7 steps/s
+  [EVAL] val_loss=5.1767 | val_acc=0.0173
+Step  23100 | loss=5.1958 | task=5.1958 | flops_frac=50.00% | lambda=0.2282 | 4.7 steps/s
+Step  23200 | loss=5.2588 | task=5.2588 | flops_frac=49.99% | lambda=0.2281 | 4.7 steps/s
+Step  23300 | loss=5.1931 | task=5.1931 | flops_frac=49.99% | lambda=0.2280 | 4.7 steps/s
+Step  23400 | loss=5.1254 | task=5.1254 | flops_frac=49.99% | lambda=0.2280 | 4.7 steps/s
+Step  23500 | loss=5.1865 | task=5.1865 | flops_frac=50.00% | lambda=0.2279 | 4.7 steps/s
+  [EVAL] val_loss=5.1697 | val_acc=0.0191
+Step  23600 | loss=5.1014 | task=5.1014 | flops_frac=49.99% | lambda=0.2278 | 4.7 steps/s
+Step  23700 | loss=5.1002 | task=5.1002 | flops_frac=50.00% | lambda=0.2277 | 4.7 steps/s
+Step  23800 | loss=5.2155 | task=5.2155 | flops_frac=49.99% | lambda=0.2276 | 4.7 steps/s
+Step  23900 | loss=5.2347 | task=5.2347 | flops_frac=49.99% | lambda=0.2276 | 4.7 steps/s
+Step  24000 | loss=5.1864 | task=5.1864 | flops_frac=49.99% | lambda=0.2275 | 4.7 steps/s
+  [EVAL] val_loss=5.1628 | val_acc=0.0173
+Step  24100 | loss=5.0996 | task=5.0996 | flops_frac=49.99% | lambda=0.2274 | 4.7 steps/s
+Step  24200 | loss=5.1808 | task=5.1808 | flops_frac=50.00% | lambda=0.2273 | 4.7 steps/s
+Step  24300 | loss=5.2005 | task=5.2005 | flops_frac=49.99% | lambda=0.2273 | 4.7 steps/s
+Step  24400 | loss=5.1951 | task=5.1951 | flops_frac=49.99% | lambda=0.2272 | 4.7 steps/s
+Step  24500 | loss=5.2009 | task=5.2009 | flops_frac=50.00% | lambda=0.2271 | 4.7 steps/s
+  [EVAL] val_loss=5.1552 | val_acc=0.0178
+Step  24600 | loss=5.0644 | task=5.0644 | flops_frac=50.00% | lambda=0.2271 | 4.7 steps/s
+Step  24700 | loss=5.1449 | task=5.1449 | flops_frac=50.00% | lambda=0.2270 | 4.7 steps/s
+Step  24800 | loss=5.1885 | task=5.1885 | flops_frac=49.99% | lambda=0.2269 | 4.7 steps/s
+Step  24900 | loss=5.2060 | task=5.2060 | flops_frac=49.99% | lambda=0.2269 | 4.7 steps/s
+Step  25000 | loss=5.1763 | task=5.1763 | flops_frac=49.99% | lambda=0.2268 | 4.7 steps/s
+  [EVAL] val_loss=5.1465 | val_acc=0.0204
+Step  25100 | loss=5.2022 | task=5.2022 | flops_frac=49.99% | lambda=0.2267 | 4.7 steps/s
+Step  25200 | loss=5.1268 | task=5.1268 | flops_frac=49.99% | lambda=0.2267 | 4.7 steps/s
+Step  25300 | loss=5.0992 | task=5.0992 | flops_frac=49.99% | lambda=0.2266 | 4.7 steps/s
+Step  25400 | loss=5.2266 | task=5.2266 | flops_frac=49.99% | lambda=0.2265 | 4.7 steps/s
+Step  25500 | loss=5.1367 | task=5.1367 | flops_frac=49.99% | lambda=0.2265 | 4.7 steps/s
+  [EVAL] val_loss=5.1396 | val_acc=0.0216
+Step  25600 | loss=5.1419 | task=5.1419 | flops_frac=50.00% | lambda=0.2264 | 4.7 steps/s
+Step  25700 | loss=5.1306 | task=5.1306 | flops_frac=50.00% | lambda=0.2264 | 4.7 steps/s
+Step  25800 | loss=5.1643 | task=5.1643 | flops_frac=49.99% | lambda=0.2263 | 4.7 steps/s
+Step  25900 | loss=5.1390 | task=5.1390 | flops_frac=49.99% | lambda=0.2263 | 4.7 steps/s
+Step  26000 | loss=5.1094 | task=5.1094 | flops_frac=50.00% | lambda=0.2262 | 4.7 steps/s
+  [EVAL] val_loss=5.1320 | val_acc=0.0212
+Step  26100 | loss=5.0964 | task=5.0964 | flops_frac=49.99% | lambda=0.2262 | 4.7 steps/s
+Step  26200 | loss=5.0342 | task=5.0342 | flops_frac=50.00% | lambda=0.2261 | 4.7 steps/s
+Step  26300 | loss=5.1617 | task=5.1617 | flops_frac=49.99% | lambda=0.2261 | 4.7 steps/s
+Step  26400 | loss=5.0075 | task=5.0075 | flops_frac=50.00% | lambda=0.2260 | 4.7 steps/s
+Step  26500 | loss=5.1940 | task=5.1940 | flops_frac=50.00% | lambda=0.2260 | 4.7 steps/s
+  [EVAL] val_loss=5.1246 | val_acc=0.0218
+Step  26600 | loss=5.0798 | task=5.0798 | flops_frac=49.99% | lambda=0.2259 | 4.7 steps/s
+Step  26700 | loss=5.0510 | task=5.0510 | flops_frac=50.00% | lambda=0.2259 | 4.7 steps/s
+Step  26800 | loss=5.0988 | task=5.0988 | flops_frac=50.00% | lambda=0.2258 | 4.7 steps/s
+Step  26900 | loss=5.1704 | task=5.1704 | flops_frac=50.00% | lambda=0.2258 | 4.7 steps/s
+Step  27000 | loss=5.0548 | task=5.0548 | flops_frac=49.99% | lambda=0.2258 | 4.7 steps/s
+  [EVAL] val_loss=5.1175 | val_acc=0.0215
+Step  27100 | loss=5.0430 | task=5.0430 | flops_frac=49.99% | lambda=0.2257 | 4.7 steps/s
+Step  27200 | loss=5.0488 | task=5.0488 | flops_frac=50.00% | lambda=0.2257 | 4.7 steps/s
+Step  27300 | loss=5.0896 | task=5.0896 | flops_frac=49.99% | lambda=0.2256 | 4.7 steps/s
+Step  27400 | loss=5.1378 | task=5.1378 | flops_frac=50.00% | lambda=0.2256 | 4.7 steps/s
+Step  27500 | loss=5.1019 | task=5.1019 | flops_frac=50.00% | lambda=0.2256 | 4.7 steps/s
+  [EVAL] val_loss=5.1108 | val_acc=0.0229
+Step  27600 | loss=5.0764 | task=5.0764 | flops_frac=50.00% | lambda=0.2255 | 4.7 steps/s
+Step  27700 | loss=5.1613 | task=5.1613 | flops_frac=49.99% | lambda=0.2255 | 4.7 steps/s
+Step  27800 | loss=5.1753 | task=5.1753 | flops_frac=50.00% | lambda=0.2255 | 4.7 steps/s
+Step  27900 | loss=5.1492 | task=5.1492 | flops_frac=50.00% | lambda=0.2254 | 4.7 steps/s
+Step  28000 | loss=5.1276 | task=5.1276 | flops_frac=49.99% | lambda=0.2254 | 4.7 steps/s
+  [EVAL] val_loss=5.1043 | val_acc=0.0229
+Step  28100 | loss=5.0373 | task=5.0373 | flops_frac=50.00% | lambda=0.2254 | 4.7 steps/s
+Step  28200 | loss=5.1913 | task=5.1913 | flops_frac=50.00% | lambda=0.2253 | 4.7 steps/s
+Step  28300 | loss=5.1175 | task=5.1175 | flops_frac=50.00% | lambda=0.2253 | 4.7 steps/s
+Step  28400 | loss=5.0851 | task=5.0851 | flops_frac=50.00% | lambda=0.2253 | 4.7 steps/s
+Step  28500 | loss=5.1483 | task=5.1483 | flops_frac=50.00% | lambda=0.2252 | 4.7 steps/s
+  [EVAL] val_loss=5.0977 | val_acc=0.0227
+Step  28600 | loss=5.1485 | task=5.1485 | flops_frac=50.00% | lambda=0.2252 | 4.7 steps/s
+Step  28700 | loss=5.0681 | task=5.0681 | flops_frac=50.00% | lambda=0.2252 | 4.7 steps/s
+Step  28800 | loss=5.0113 | task=5.0113 | flops_frac=50.00% | lambda=0.2251 | 4.7 steps/s
+Step  28900 | loss=5.1249 | task=5.1249 | flops_frac=50.00% | lambda=0.2251 | 4.7 steps/s
+Step  29000 | loss=5.0594 | task=5.0594 | flops_frac=50.00% | lambda=0.2251 | 4.7 steps/s
+  [EVAL] val_loss=5.0903 | val_acc=0.0228
+Step  29100 | loss=5.1051 | task=5.1051 | flops_frac=50.00% | lambda=0.2251 | 4.7 steps/s
+Step  29200 | loss=5.0805 | task=5.0805 | flops_frac=50.00% | lambda=0.2250 | 4.7 steps/s
+Step  29300 | loss=5.1298 | task=5.1298 | flops_frac=50.00% | lambda=0.2250 | 4.7 steps/s
+Step  29400 | loss=5.1201 | task=5.1201 | flops_frac=50.00% | lambda=0.2250 | 4.7 steps/s
+Step  29500 | loss=5.1094 | task=5.1094 | flops_frac=50.00% | lambda=0.2249 | 4.7 steps/s
+  [EVAL] val_loss=5.0837 | val_acc=0.0227
+Step  29600 | loss=5.0048 | task=5.0048 | flops_frac=50.00% | lambda=0.2249 | 4.7 steps/s
+Step  29700 | loss=5.1319 | task=5.1319 | flops_frac=50.00% | lambda=0.2249 | 4.7 steps/s
+Step  29800 | loss=5.0899 | task=5.0899 | flops_frac=50.00% | lambda=0.2249 | 4.7 steps/s
+Step  29900 | loss=5.0573 | task=5.0573 | flops_frac=50.00% | lambda=0.2249 | 4.7 steps/s
+Step  30000 | loss=5.0402 | task=5.0402 | flops_frac=50.00% | lambda=0.2248 | 4.7 steps/s
+  [EVAL] val_loss=5.0770 | val_acc=0.0231
+Step  30100 | loss=5.1307 | task=5.1307 | flops_frac=50.00% | lambda=0.2248 | 4.7 steps/s
+Step  30200 | loss=5.0598 | task=5.0598 | flops_frac=50.00% | lambda=0.2248 | 4.7 steps/s
+Step  30300 | loss=5.0692 | task=5.0692 | flops_frac=50.00% | lambda=0.2248 | 4.7 steps/s
+Step  30400 | loss=4.9964 | task=4.9964 | flops_frac=50.00% | lambda=0.2247 | 4.7 steps/s
+Step  30500 | loss=5.0212 | task=5.0212 | flops_frac=50.00% | lambda=0.2247 | 4.7 steps/s
+  [EVAL] val_loss=5.0690 | val_acc=0.0229
+Step  30600 | loss=5.0923 | task=5.0923 | flops_frac=50.00% | lambda=0.2247 | 4.7 steps/s
+Step  30700 | loss=5.0854 | task=5.0854 | flops_frac=50.00% | lambda=0.2247 | 4.7 steps/s
+Step  30800 | loss=5.0467 | task=5.0467 | flops_frac=50.00% | lambda=0.2247 | 4.7 steps/s
+Step  30900 | loss=5.2151 | task=5.2151 | flops_frac=50.00% | lambda=0.2246 | 4.7 steps/s
+Step  31000 | loss=5.0593 | task=5.0593 | flops_frac=50.00% | lambda=0.2246 | 4.7 steps/s
+  [EVAL] val_loss=5.0618 | val_acc=0.0237
+Step  31100 | loss=5.1159 | task=5.1159 | flops_frac=50.00% | lambda=0.2246 | 4.7 steps/s
+Step  31200 | loss=5.0401 | task=5.0401 | flops_frac=50.00% | lambda=0.2246 | 4.7 steps/s
+Step  31300 | loss=5.0427 | task=5.0427 | flops_frac=50.00% | lambda=0.2246 | 4.7 steps/s
+Step  31400 | loss=5.1420 | task=5.1420 | flops_frac=50.00% | lambda=0.2245 | 4.7 steps/s
+Step  31500 | loss=5.0605 | task=5.0605 | flops_frac=50.00% | lambda=0.2245 | 4.7 steps/s
+  [EVAL] val_loss=5.0551 | val_acc=0.0240
+Step  31600 | loss=5.0374 | task=5.0374 | flops_frac=50.00% | lambda=0.2245 | 4.7 steps/s
+Step  31700 | loss=5.0160 | task=5.0160 | flops_frac=50.00% | lambda=0.2245 | 4.7 steps/s
+Step  31800 | loss=4.9839 | task=4.9839 | flops_frac=50.00% | lambda=0.2245 | 4.7 steps/s
+Step  31900 | loss=5.0379 | task=5.0379 | flops_frac=50.00% | lambda=0.2245 | 4.7 steps/s
+Step  32000 | loss=5.0968 | task=5.0968 | flops_frac=50.00% | lambda=0.2244 | 4.7 steps/s
+  [EVAL] val_loss=5.0488 | val_acc=0.0247
+Step  32100 | loss=5.1263 | task=5.1263 | flops_frac=50.00% | lambda=0.2244 | 4.7 steps/s
+Step  32200 | loss=4.9907 | task=4.9907 | flops_frac=50.00% | lambda=0.2244 | 4.7 steps/s
+Step  32300 | loss=5.0053 | task=5.0053 | flops_frac=50.00% | lambda=0.2244 | 4.7 steps/s
+Step  32400 | loss=5.0839 | task=5.0839 | flops_frac=50.00% | lambda=0.2244 | 4.7 steps/s
+Step  32500 | loss=4.9702 | task=4.9702 | flops_frac=50.00% | lambda=0.2244 | 4.7 steps/s
+  [EVAL] val_loss=5.0423 | val_acc=0.0260
+Step  32600 | loss=5.0342 | task=5.0342 | flops_frac=50.00% | lambda=0.2243 | 4.7 steps/s
+Step  32700 | loss=5.1163 | task=5.1163 | flops_frac=50.00% | lambda=0.2243 | 4.7 steps/s
+Step  32800 | loss=5.1239 | task=5.1239 | flops_frac=50.00% | lambda=0.2243 | 4.7 steps/s
+Step  32900 | loss=4.9054 | task=4.9054 | flops_frac=50.00% | lambda=0.2243 | 4.7 steps/s
+Step  33000 | loss=5.0501 | task=5.0501 | flops_frac=50.00% | lambda=0.2243 | 4.7 steps/s
+  [EVAL] val_loss=5.0346 | val_acc=0.0254
+Step  33100 | loss=5.1177 | task=5.1177 | flops_frac=50.00% | lambda=0.2243 | 4.7 steps/s
+Step  33200 | loss=5.0134 | task=5.0134 | flops_frac=50.00% | lambda=0.2243 | 4.7 steps/s
+Step  33300 | loss=5.0279 | task=5.0279 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+Step  33400 | loss=4.9852 | task=4.9852 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+Step  33500 | loss=4.9950 | task=4.9950 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+  [EVAL] val_loss=5.0272 | val_acc=0.0254
+Step  33600 | loss=4.9580 | task=4.9580 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+Step  33700 | loss=5.0729 | task=5.0729 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+Step  33800 | loss=5.1302 | task=5.1302 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+Step  33900 | loss=4.9699 | task=4.9699 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+Step  34000 | loss=5.0156 | task=5.0156 | flops_frac=50.00% | lambda=0.2242 | 4.7 steps/s
+  [EVAL] val_loss=5.0205 | val_acc=0.0263
+Step  34100 | loss=4.9586 | task=4.9586 | flops_frac=50.00% | lambda=0.2241 | 4.7 steps/s
+Step  34200 | loss=5.0293 | task=5.0293 | flops_frac=50.00% | lambda=0.2241 | 4.7 steps/s
+Step  34300 | loss=4.9291 | task=4.9291 | flops_frac=50.00% | lambda=0.2241 | 4.7 steps/s
+Step  34400 | loss=4.9972 | task=4.9972 | flops_frac=50.00% | lambda=0.2241 | 4.7 steps/s
+Step  34500 | loss=5.0138 | task=5.0138 | flops_frac=50.00% | lambda=0.2241 | 4.7 steps/s
+  [EVAL] val_loss=5.0144 | val_acc=0.0267
+Step  34600 | loss=5.0126 | task=5.0126 | flops_frac=50.00% | lambda=0.2241 | 4.7 steps/s
+Step  34700 | loss=4.9051 | task=4.9051 | flops_frac=50.00% | lambda=0.2241 | 4.7 steps/s
+Step  34800 | loss=5.1282 | task=5.1282 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  34900 | loss=5.0118 | task=5.0118 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  35000 | loss=5.0176 | task=5.0176 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+  [EVAL] val_loss=5.0060 | val_acc=0.0273
+Step  35100 | loss=5.1489 | task=5.1489 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  35200 | loss=4.9795 | task=4.9795 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  35300 | loss=5.0631 | task=5.0631 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  35400 | loss=5.0226 | task=5.0226 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  35500 | loss=4.9478 | task=4.9478 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+  [EVAL] val_loss=4.9992 | val_acc=0.0293
+Step  35600 | loss=4.9617 | task=4.9617 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  35700 | loss=5.0714 | task=5.0714 | flops_frac=50.00% | lambda=0.2240 | 4.7 steps/s
+Step  35800 | loss=4.9281 | task=4.9281 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  35900 | loss=5.0532 | task=5.0532 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  36000 | loss=5.0249 | task=5.0249 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+  [EVAL] val_loss=4.9926 | val_acc=0.0291
+Step  36100 | loss=4.9284 | task=4.9284 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  36200 | loss=5.0822 | task=5.0822 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  36300 | loss=4.9994 | task=4.9994 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  36400 | loss=4.9555 | task=4.9555 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  36500 | loss=4.9706 | task=4.9706 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+  [EVAL] val_loss=4.9864 | val_acc=0.0296
+Step  36600 | loss=5.0103 | task=5.0103 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  36700 | loss=5.0752 | task=5.0752 | flops_frac=50.00% | lambda=0.2239 | 4.7 steps/s
+Step  36800 | loss=4.8170 | task=4.8170 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  36900 | loss=4.9254 | task=4.9254 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  37000 | loss=4.9885 | task=4.9885 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+  [EVAL] val_loss=4.9813 | val_acc=0.0285
+Step  37100 | loss=5.0307 | task=5.0307 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  37200 | loss=5.1304 | task=5.1304 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  37300 | loss=4.9919 | task=4.9919 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  37400 | loss=5.0804 | task=5.0804 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  37500 | loss=5.0026 | task=5.0026 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+  [EVAL] val_loss=4.9749 | val_acc=0.0301
+Step  37600 | loss=4.8499 | task=4.8499 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  37700 | loss=4.9764 | task=4.9764 | flops_frac=50.00% | lambda=0.2238 | 4.7 steps/s
+Step  37800 | loss=5.0152 | task=5.0152 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  37900 | loss=4.9582 | task=4.9582 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38000 | loss=5.0971 | task=5.0971 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+  [EVAL] val_loss=4.9680 | val_acc=0.0314
+Step  38100 | loss=5.1021 | task=5.1021 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38200 | loss=4.9893 | task=4.9893 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38300 | loss=4.9342 | task=4.9342 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38400 | loss=4.9955 | task=4.9955 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38500 | loss=4.7018 | task=4.7018 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+  [EVAL] val_loss=4.9629 | val_acc=0.0317
+Step  38600 | loss=4.8865 | task=4.8865 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38700 | loss=4.8835 | task=4.8835 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38800 | loss=4.7689 | task=4.7689 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  38900 | loss=4.9389 | task=4.9389 | flops_frac=50.00% | lambda=0.2237 | 4.7 steps/s
+Step  39000 | loss=5.0304 | task=5.0304 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+  [EVAL] val_loss=4.9575 | val_acc=0.0317
+Step  39100 | loss=4.9254 | task=4.9254 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  39200 | loss=4.9624 | task=4.9624 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  39300 | loss=4.8707 | task=4.8707 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  39400 | loss=4.9186 | task=4.9186 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  39500 | loss=4.9659 | task=4.9659 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+  [EVAL] val_loss=4.9526 | val_acc=0.0308
+Step  39600 | loss=4.9169 | task=4.9169 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  39700 | loss=4.9591 | task=4.9591 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  39800 | loss=4.9778 | task=4.9778 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  39900 | loss=4.9861 | task=4.9861 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  40000 | loss=4.8714 | task=4.8714 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+  [EVAL] val_loss=4.9452 | val_acc=0.0324
+Step  40100 | loss=5.0491 | task=5.0491 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  40200 | loss=4.8837 | task=4.8837 | flops_frac=50.00% | lambda=0.2236 | 4.7 steps/s
+Step  40300 | loss=4.9602 | task=4.9602 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  40400 | loss=5.0015 | task=5.0015 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  40500 | loss=4.9334 | task=4.9334 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+  [EVAL] val_loss=4.9376 | val_acc=0.0345
+Step  40600 | loss=4.9207 | task=4.9207 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  40700 | loss=4.8865 | task=4.8865 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  40800 | loss=5.1331 | task=5.1331 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  40900 | loss=5.0717 | task=5.0717 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  41000 | loss=4.8573 | task=4.8573 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+  [EVAL] val_loss=4.9332 | val_acc=0.0341
+Step  41100 | loss=5.0413 | task=5.0413 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  41200 | loss=5.0839 | task=5.0839 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  41300 | loss=4.7862 | task=4.7862 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  41400 | loss=4.7202 | task=4.7202 | flops_frac=50.00% | lambda=0.2235 | 4.7 steps/s
+Step  41500 | loss=4.9125 | task=4.9125 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+  [EVAL] val_loss=4.9289 | val_acc=0.0337
+Step  41600 | loss=4.9373 | task=4.9373 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  41700 | loss=4.9042 | task=4.9042 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+Step  41800 | loss=4.9585 | task=4.9585 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+Step  41900 | loss=4.8617 | task=4.8617 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+Step  42000 | loss=5.0124 | task=5.0124 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+  [EVAL] val_loss=4.9231 | val_acc=0.0349
+Step  42100 | loss=4.9897 | task=4.9897 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  42200 | loss=4.9159 | task=4.9159 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+Step  42300 | loss=4.9315 | task=4.9315 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+Step  42400 | loss=4.9368 | task=4.9368 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+Step  42500 | loss=4.7223 | task=4.7223 | flops_frac=50.00% | lambda=0.2234 | 4.7 steps/s
+  [EVAL] val_loss=4.9160 | val_acc=0.0361
+Step  42600 | loss=5.0208 | task=5.0208 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  42700 | loss=4.9032 | task=4.9032 | flops_frac=50.00% | lambda=0.2233 | 4.7 steps/s
+Step  42800 | loss=4.9873 | task=4.9873 | flops_frac=50.00% | lambda=0.2233 | 4.7 steps/s
+Step  42900 | loss=5.0420 | task=5.0420 | flops_frac=50.00% | lambda=0.2233 | 4.7 steps/s
+Step  43000 | loss=4.9602 | task=4.9602 | flops_frac=50.00% | lambda=0.2233 | 4.7 steps/s
+  [EVAL] val_loss=4.9101 | val_acc=0.0359
+Step  43100 | loss=5.1153 | task=5.1153 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  43200 | loss=4.9942 | task=4.9942 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  43300 | loss=4.9948 | task=4.9948 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  43400 | loss=4.7418 | task=4.7418 | flops_frac=50.00% | lambda=0.2233 | 4.7 steps/s
+Step  43500 | loss=4.9004 | task=4.9004 | flops_frac=50.00% | lambda=0.2233 | 4.7 steps/s
+  [EVAL] val_loss=4.9040 | val_acc=0.0370
+Step  43600 | loss=4.8690 | task=4.8690 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  43700 | loss=4.9627 | task=4.9627 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  43800 | loss=4.7938 | task=4.7938 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  43900 | loss=4.9805 | task=4.9805 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  44000 | loss=4.8777 | task=4.8777 | flops_frac=50.00% | lambda=0.2233 | 4.7 steps/s
+  [EVAL] val_loss=4.8995 | val_acc=0.0371
+Step  44100 | loss=4.8622 | task=4.8622 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  44200 | loss=4.9911 | task=4.9911 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  44300 | loss=4.7925 | task=4.7925 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  44400 | loss=4.7827 | task=4.7827 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  44500 | loss=4.9965 | task=4.9965 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+  [EVAL] val_loss=4.8919 | val_acc=0.0382
+Step  44600 | loss=4.8923 | task=4.8923 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  44700 | loss=5.0135 | task=5.0135 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  44800 | loss=4.9228 | task=4.9228 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  44900 | loss=4.8431 | task=4.8431 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  45000 | loss=4.6803 | task=4.6803 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+  [EVAL] val_loss=4.8875 | val_acc=0.0373
+Step  45100 | loss=4.6787 | task=4.6787 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  45200 | loss=4.8282 | task=4.8282 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  45300 | loss=4.7438 | task=4.7438 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  45400 | loss=4.6900 | task=4.6900 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  45500 | loss=4.7965 | task=4.7965 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+  [EVAL] val_loss=4.8793 | val_acc=0.0392
+Step  45600 | loss=4.9042 | task=4.9042 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  45700 | loss=4.8211 | task=4.8211 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  45800 | loss=4.8551 | task=4.8551 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  45900 | loss=4.8549 | task=4.8549 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46000 | loss=4.9701 | task=4.9701 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+  [EVAL] val_loss=4.8739 | val_acc=0.0391
+Step  46100 | loss=4.8651 | task=4.8651 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46200 | loss=4.8792 | task=4.8792 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46300 | loss=5.0177 | task=5.0177 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46400 | loss=4.9353 | task=4.9353 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46500 | loss=4.8339 | task=4.8339 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+  [EVAL] val_loss=4.8677 | val_acc=0.0397
+Step  46600 | loss=4.7944 | task=4.7944 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46700 | loss=4.9030 | task=4.9030 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46800 | loss=4.8123 | task=4.8123 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  46900 | loss=4.7650 | task=4.7650 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  47000 | loss=4.9368 | task=4.9368 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+  [EVAL] val_loss=4.8620 | val_acc=0.0402
+Step  47100 | loss=4.9695 | task=4.9695 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  47200 | loss=4.8568 | task=4.8568 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  47300 | loss=5.0252 | task=5.0252 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  47400 | loss=4.8026 | task=4.8026 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  47500 | loss=4.6251 | task=4.6251 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+  [EVAL] val_loss=4.8567 | val_acc=0.0416
+Step  47600 | loss=4.7613 | task=4.7613 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  47700 | loss=4.8104 | task=4.8104 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  47800 | loss=4.7903 | task=4.7903 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  47900 | loss=4.8494 | task=4.8494 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48000 | loss=4.6965 | task=4.6965 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+  [EVAL] val_loss=4.8514 | val_acc=0.0413
+Step  48100 | loss=4.7647 | task=4.7647 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48200 | loss=4.7427 | task=4.7427 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48300 | loss=4.7111 | task=4.7111 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48400 | loss=4.5402 | task=4.5402 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48500 | loss=4.8373 | task=4.8373 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+  [EVAL] val_loss=4.8453 | val_acc=0.0414
+Step  48600 | loss=4.6938 | task=4.6938 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48700 | loss=4.8993 | task=4.8993 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48800 | loss=4.7306 | task=4.7306 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  48900 | loss=4.7422 | task=4.7422 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  49000 | loss=4.8115 | task=4.8115 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+  [EVAL] val_loss=4.8389 | val_acc=0.0431
+Step  49100 | loss=4.7778 | task=4.7778 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+Step  49200 | loss=4.9239 | task=4.9239 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+Step  49300 | loss=4.7371 | task=4.7371 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+Step  49400 | loss=4.9529 | task=4.9529 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+Step  49500 | loss=4.9440 | task=4.9440 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+  [EVAL] val_loss=4.8350 | val_acc=0.0433
+Step  49600 | loss=4.6877 | task=4.6877 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+Step  49700 | loss=4.8719 | task=4.8719 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+Step  49800 | loss=4.9678 | task=4.9678 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+Step  49900 | loss=4.8691 | task=4.8691 | flops_frac=50.00% | lambda=0.2229 | 4.6 steps/s
+
+Training complete in 10768.0s
+
+Final accuracy: 0.0432
+Final lambda:   0.2229
+Final FLOPs:    180,036,480 (26% of dense)
+Mask logit distributions (evidence of uniform collapse):
+  Layer 0: mean=1.42 std=3.51 range=[-7.84, 11.16] active=57%
+  Layer 1: mean=2.45 std=2.71 range=[-4.34, 8.06] active=79%
+  Layer 2: mean=1.37 std=3.91 range=[-7.49, 11.62] active=51%
+  Layer 3: mean=2.76 std=2.60 range=[-3.39, 9.00] active=85%
+  Layer 4: mean=-2.81 std=2.36 range=[-6.89, 7.79] active=8%
+  Layer 5: mean=-0.62 std=2.48 range=[-4.97, 7.00] active=22%
+  Layer 6: mean=1.70 std=3.63 range=[-5.73, 11.22] active=58%
+  Layer 7: mean=2.62 std=2.74 range=[-4.86, 7.62] active=80%
+  Layer 8: mean=1.39 std=3.64 range=[-6.80, 11.09] active=56%
+  Layer 9: mean=2.85 std=2.58 range=[-3.23, 8.37] active=82%
+  Layer 10: mean=0.21 std=3.56 range=[-5.82, 10.71] active=36%
+  Layer 11: mean=2.49 std=2.57 range=[-3.52, 8.53] active=78%
+  Layer 12: mean=0.59 std=3.13 range=[-6.05, 9.32] active=46%
+  Layer 13: mean=1.99 std=2.41 range=[-3.91, 6.78] active=76%
+  Layer 14: mean=1.46 std=3.79 range=[-8.16, 13.35] active=52%
+  Layer 15: mean=2.70 std=2.52 range=[-3.17, 7.94] active=85%
+  Layer 16: mean=1.60 std=3.54 range=[-6.21, 11.64] active=58%
+  Layer 17: mean=2.96 std=2.60 range=[-3.97, 8.27] active=85%
+  Layer 18: mean=0.88 std=3.23 range=[-6.42, 10.52] active=47%
+  Layer 19: mean=2.26 std=2.43 range=[-3.25, 6.88] active=78%
+  Layer 20: mean=0.53 std=3.20 range=[-10.73, 10.46] active=41%
+  Layer 21: mean=2.88 std=2.46 range=[-1.96, 7.99] active=85%
+  Layer 22: mean=-4.20 std=0.78 range=[-5.83, -1.80] active=0%
+  Layer 23: mean=-3.64 std=0.73 range=[-5.09, -1.72] active=0%
+  Layer 24: mean=-1.42 std=1.35 range=[-4.13, 5.70] active=11%
+  Layer 25: mean=0.15 std=1.42 range=[-3.17, 4.13] active=48%
+  Layer 26: mean=1.18 std=3.38 range=[-7.67, 9.66] active=54%
+  Layer 27: mean=2.51 std=2.36 range=[-3.97, 7.12] active=84%
+  Layer 28: mean=-1.26 std=1.86 range=[-4.78, 7.55] active=16%
+  Layer 29: mean=0.85 std=1.75 range=[-2.47, 4.79] active=64%
+  Layer 30: mean=1.70 std=3.66 range=[-7.62, 11.52] active=58%
+  Layer 31: mean=3.17 std=2.78 range=[-2.46, 8.82] active=85%
+Results saved to /home/sweilam/Research/KaleidoNet/results/convergence/lagrangian_tiny_imagenet_seed4.json
+  [lagrangian/tiny_imagenet/seed4] OK in 10795s  acc=0.0432
+
+============================================================
+  Lagrangian Pruning | tiny_imagenet | seed=5 | 50000 steps
+============================================================
+  Dense FLOPs:   684,957,696
+  Target ratio:  50%
+Step      0 | loss=5.3578 | task=5.3566 | flops_frac=62.25% | lambda=0.0112 | 4.3 steps/s
+Step    100 | loss=5.3345 | task=5.3211 | flops_frac=60.67% | lambda=0.1270 | 5.7 steps/s
+Step    200 | loss=5.4190 | task=5.4009 | flops_frac=58.20% | lambda=0.2215 | 5.5 steps/s
+Step    300 | loss=5.4101 | task=5.3943 | flops_frac=55.48% | lambda=0.2899 | 5.5 steps/s
+Step    400 | loss=5.4566 | task=5.4476 | flops_frac=52.73% | lambda=0.3308 | 5.5 steps/s
+Step    500 | loss=5.3194 | task=5.3192 | flops_frac=50.08% | lambda=0.3446 | 5.5 steps/s
+  [EVAL] val_loss=5.4016 | val_acc=0.0089
+Step    600 | loss=5.3269 | task=5.3269 | flops_frac=49.75% | lambda=0.3424 | 4.7 steps/s
+Step    700 | loss=5.4051 | task=5.4051 | flops_frac=49.77% | lambda=0.3400 | 4.9 steps/s
+Step    800 | loss=5.3972 | task=5.3972 | flops_frac=49.78% | lambda=0.3377 | 4.9 steps/s
+Step    900 | loss=5.3794 | task=5.3794 | flops_frac=49.79% | lambda=0.3356 | 5.0 steps/s
+Step   1000 | loss=5.3382 | task=5.3382 | flops_frac=49.80% | lambda=0.3335 | 5.0 steps/s
+  [EVAL] val_loss=5.3816 | val_acc=0.0102
+Step   1100 | loss=5.3818 | task=5.3818 | flops_frac=49.81% | lambda=0.3316 | 4.7 steps/s
+Step   1200 | loss=5.3172 | task=5.3172 | flops_frac=49.82% | lambda=0.3298 | 4.8 steps/s
+Step   1300 | loss=5.3781 | task=5.3781 | flops_frac=49.83% | lambda=0.3281 | 4.8 steps/s
+Step   1400 | loss=5.4296 | task=5.4296 | flops_frac=49.84% | lambda=0.3265 | 4.9 steps/s
+Step   1500 | loss=5.3881 | task=5.3881 | flops_frac=49.85% | lambda=0.3249 | 4.9 steps/s
+  [EVAL] val_loss=5.3573 | val_acc=0.0110
+Step   1600 | loss=5.4114 | task=5.4114 | flops_frac=49.86% | lambda=0.3235 | 4.7 steps/s
+Step   1700 | loss=5.3725 | task=5.3725 | flops_frac=49.87% | lambda=0.3222 | 4.7 steps/s
+Step   1800 | loss=5.4061 | task=5.4061 | flops_frac=49.88% | lambda=0.3210 | 4.8 steps/s
+Step   1900 | loss=5.3193 | task=5.3193 | flops_frac=49.89% | lambda=0.3198 | 4.8 steps/s
+Step   2000 | loss=5.4067 | task=5.4067 | flops_frac=49.90% | lambda=0.3187 | 4.8 steps/s
+  [EVAL] val_loss=5.3453 | val_acc=0.0115
+Step   2100 | loss=5.3983 | task=5.3983 | flops_frac=49.90% | lambda=0.3177 | 4.7 steps/s
+Step   2200 | loss=5.2522 | task=5.2522 | flops_frac=49.91% | lambda=0.3168 | 4.7 steps/s
+Step   2300 | loss=5.3689 | task=5.3689 | flops_frac=49.92% | lambda=0.3160 | 4.7 steps/s
+Step   2400 | loss=5.2957 | task=5.2957 | flops_frac=49.93% | lambda=0.3153 | 4.8 steps/s
+Step   2500 | loss=5.4711 | task=5.4711 | flops_frac=49.94% | lambda=0.3146 | 4.8 steps/s
+  [EVAL] val_loss=5.3427 | val_acc=0.0110
+Step   2600 | loss=5.3765 | task=5.3765 | flops_frac=49.94% | lambda=0.3140 | 4.7 steps/s
+Step   2700 | loss=5.3072 | task=5.3072 | flops_frac=49.95% | lambda=0.3135 | 4.7 steps/s
+Step   2800 | loss=5.3763 | task=5.3763 | flops_frac=49.96% | lambda=0.3130 | 4.7 steps/s
+Step   2900 | loss=5.3583 | task=5.3583 | flops_frac=49.96% | lambda=0.3126 | 4.7 steps/s
+Step   3000 | loss=5.4181 | task=5.4181 | flops_frac=49.97% | lambda=0.3122 | 4.8 steps/s
+  [EVAL] val_loss=5.3397 | val_acc=0.0114
+Step   3100 | loss=5.3348 | task=5.3348 | flops_frac=49.97% | lambda=0.3119 | 4.6 steps/s
+Step   3200 | loss=5.4217 | task=5.4217 | flops_frac=49.98% | lambda=0.3117 | 4.7 steps/s
+Step   3300 | loss=5.3582 | task=5.3582 | flops_frac=49.99% | lambda=0.3115 | 4.7 steps/s
+Step   3400 | loss=5.3679 | task=5.3679 | flops_frac=50.00% | lambda=0.3115 | 4.7 steps/s
+Step   3500 | loss=5.3584 | task=5.3584 | flops_frac=49.90% | lambda=0.3109 | 4.7 steps/s
+  [EVAL] val_loss=5.3361 | val_acc=0.0127
+Step   3600 | loss=5.3861 | task=5.3861 | flops_frac=49.91% | lambda=0.3099 | 4.6 steps/s
+Step   3700 | loss=5.3873 | task=5.3873 | flops_frac=49.92% | lambda=0.3090 | 4.7 steps/s
+Step   3800 | loss=5.3474 | task=5.3474 | flops_frac=49.92% | lambda=0.3082 | 4.7 steps/s
+Step   3900 | loss=5.3749 | task=5.3749 | flops_frac=49.93% | lambda=0.3075 | 4.7 steps/s
+Step   4000 | loss=5.3896 | task=5.3896 | flops_frac=49.94% | lambda=0.3068 | 4.7 steps/s
+  [EVAL] val_loss=5.3349 | val_acc=0.0128
+Step   4100 | loss=5.4494 | task=5.4494 | flops_frac=49.95% | lambda=0.3062 | 4.6 steps/s
+Step   4200 | loss=5.3977 | task=5.3977 | flops_frac=49.96% | lambda=0.3058 | 4.7 steps/s
+Step   4300 | loss=5.3268 | task=5.3268 | flops_frac=49.97% | lambda=0.3054 | 4.7 steps/s
+Step   4400 | loss=5.3851 | task=5.3851 | flops_frac=49.98% | lambda=0.3051 | 4.7 steps/s
+Step   4500 | loss=5.4182 | task=5.4182 | flops_frac=49.99% | lambda=0.3050 | 4.7 steps/s
+  [EVAL] val_loss=5.3340 | val_acc=0.0137
+Step   4600 | loss=5.3864 | task=5.3864 | flops_frac=50.00% | lambda=0.3049 | 4.7 steps/s
+Step   4700 | loss=5.4246 | task=5.4246 | flops_frac=49.88% | lambda=0.3041 | 4.7 steps/s
+Step   4800 | loss=5.4244 | task=5.4244 | flops_frac=49.89% | lambda=0.3029 | 4.7 steps/s
+Step   4900 | loss=5.3407 | task=5.3407 | flops_frac=49.90% | lambda=0.3018 | 4.7 steps/s
+Step   5000 | loss=5.4005 | task=5.4005 | flops_frac=49.91% | lambda=0.3008 | 4.7 steps/s
+  [EVAL] val_loss=5.3328 | val_acc=0.0138
+Step   5100 | loss=5.4352 | task=5.4352 | flops_frac=49.92% | lambda=0.3000 | 4.7 steps/s
+Step   5200 | loss=5.3797 | task=5.3797 | flops_frac=49.93% | lambda=0.2992 | 4.7 steps/s
+Step   5300 | loss=5.4117 | task=5.4117 | flops_frac=49.95% | lambda=0.2986 | 4.7 steps/s
+Step   5400 | loss=5.3886 | task=5.3886 | flops_frac=49.96% | lambda=0.2982 | 4.7 steps/s
+Step   5500 | loss=5.3256 | task=5.3256 | flops_frac=49.97% | lambda=0.2978 | 4.7 steps/s
+  [EVAL] val_loss=5.3317 | val_acc=0.0137
+Step   5600 | loss=5.3385 | task=5.3385 | flops_frac=49.99% | lambda=0.2976 | 4.7 steps/s
+Step   5700 | loss=5.4417 | task=5.4417 | flops_frac=49.86% | lambda=0.2972 | 4.7 steps/s
+Step   5800 | loss=5.3811 | task=5.3811 | flops_frac=49.87% | lambda=0.2958 | 4.7 steps/s
+Step   5900 | loss=5.4118 | task=5.4118 | flops_frac=49.88% | lambda=0.2946 | 4.7 steps/s
+Step   6000 | loss=5.3208 | task=5.3208 | flops_frac=49.90% | lambda=0.2935 | 4.7 steps/s
+  [EVAL] val_loss=5.3299 | val_acc=0.0129
+Step   6100 | loss=5.4190 | task=5.4190 | flops_frac=49.92% | lambda=0.2926 | 4.7 steps/s
+Step   6200 | loss=5.5371 | task=5.5371 | flops_frac=49.94% | lambda=0.2919 | 4.7 steps/s
+Step   6300 | loss=5.4727 | task=5.4727 | flops_frac=49.96% | lambda=0.2914 | 4.7 steps/s
+Step   6400 | loss=5.3837 | task=5.3837 | flops_frac=49.98% | lambda=0.2911 | 4.7 steps/s
+Step   6500 | loss=5.3743 | task=5.3743 | flops_frac=50.00% | lambda=0.2910 | 4.7 steps/s
+  [EVAL] val_loss=5.3286 | val_acc=0.0123
+Step   6600 | loss=5.3271 | task=5.3271 | flops_frac=49.86% | lambda=0.2898 | 4.7 steps/s
+Step   6700 | loss=5.3375 | task=5.3375 | flops_frac=49.88% | lambda=0.2885 | 4.7 steps/s
+Step   6800 | loss=5.4800 | task=5.4800 | flops_frac=49.90% | lambda=0.2874 | 4.7 steps/s
+Step   6900 | loss=5.3546 | task=5.3546 | flops_frac=49.92% | lambda=0.2865 | 4.7 steps/s
+Step   7000 | loss=5.3519 | task=5.3519 | flops_frac=49.95% | lambda=0.2859 | 4.7 steps/s
+  [EVAL] val_loss=5.3269 | val_acc=0.0123
+Step   7100 | loss=5.3562 | task=5.3562 | flops_frac=49.97% | lambda=0.2855 | 4.7 steps/s
+Step   7200 | loss=5.4477 | task=5.4477 | flops_frac=50.00% | lambda=0.2853 | 4.7 steps/s
+Step   7300 | loss=5.4469 | task=5.4469 | flops_frac=49.86% | lambda=0.2839 | 4.7 steps/s
+Step   7400 | loss=5.2972 | task=5.2972 | flops_frac=49.89% | lambda=0.2827 | 4.7 steps/s
+Step   7500 | loss=5.4164 | task=5.4164 | flops_frac=49.91% | lambda=0.2817 | 4.7 steps/s
+  [EVAL] val_loss=5.3246 | val_acc=0.0124
+Step   7600 | loss=5.4093 | task=5.4093 | flops_frac=49.94% | lambda=0.2809 | 4.7 steps/s
+Step   7700 | loss=5.3947 | task=5.3947 | flops_frac=49.96% | lambda=0.2804 | 4.7 steps/s
+Step   7800 | loss=5.3901 | task=5.3901 | flops_frac=49.99% | lambda=0.2802 | 4.7 steps/s
+Step   7900 | loss=5.3165 | task=5.3165 | flops_frac=49.86% | lambda=0.2793 | 4.7 steps/s
+Step   8000 | loss=5.3675 | task=5.3675 | flops_frac=49.89% | lambda=0.2781 | 4.7 steps/s
+  [EVAL] val_loss=5.3221 | val_acc=0.0129
+Step   8100 | loss=5.3144 | task=5.3144 | flops_frac=49.92% | lambda=0.2771 | 4.7 steps/s
+Step   8200 | loss=5.2885 | task=5.2885 | flops_frac=49.95% | lambda=0.2765 | 4.7 steps/s
+Step   8300 | loss=5.3922 | task=5.3922 | flops_frac=49.98% | lambda=0.2762 | 4.7 steps/s
+Step   8400 | loss=5.3873 | task=5.3873 | flops_frac=49.87% | lambda=0.2755 | 4.7 steps/s
+Step   8500 | loss=5.3350 | task=5.3350 | flops_frac=49.90% | lambda=0.2744 | 4.7 steps/s
+  [EVAL] val_loss=5.3195 | val_acc=0.0129
+Step   8600 | loss=5.2733 | task=5.2733 | flops_frac=49.93% | lambda=0.2736 | 4.7 steps/s
+Step   8700 | loss=5.3660 | task=5.3660 | flops_frac=49.97% | lambda=0.2731 | 4.7 steps/s
+Step   8800 | loss=5.3643 | task=5.3643 | flops_frac=49.97% | lambda=0.2729 | 4.7 steps/s
+Step   8900 | loss=5.2475 | task=5.2475 | flops_frac=49.88% | lambda=0.2717 | 4.7 steps/s
+Step   9000 | loss=5.3229 | task=5.3229 | flops_frac=49.92% | lambda=0.2707 | 4.7 steps/s
+  [EVAL] val_loss=5.3167 | val_acc=0.0123
+Step   9100 | loss=5.3454 | task=5.3454 | flops_frac=49.95% | lambda=0.2700 | 4.7 steps/s
+Step   9200 | loss=5.4398 | task=5.4398 | flops_frac=49.99% | lambda=0.2698 | 4.7 steps/s
+Step   9300 | loss=5.4059 | task=5.4059 | flops_frac=49.89% | lambda=0.2690 | 4.7 steps/s
+Step   9400 | loss=5.3864 | task=5.3864 | flops_frac=49.93% | lambda=0.2681 | 4.7 steps/s
+Step   9500 | loss=5.4154 | task=5.4154 | flops_frac=49.97% | lambda=0.2676 | 4.7 steps/s
+  [EVAL] val_loss=5.3131 | val_acc=0.0121
+Step   9600 | loss=5.2742 | task=5.2742 | flops_frac=49.90% | lambda=0.2674 | 4.7 steps/s
+Step   9700 | loss=5.3317 | task=5.3317 | flops_frac=49.91% | lambda=0.2663 | 4.7 steps/s
+Step   9800 | loss=5.3176 | task=5.3176 | flops_frac=49.95% | lambda=0.2657 | 4.7 steps/s
+Step   9900 | loss=5.3983 | task=5.3983 | flops_frac=50.00% | lambda=0.2654 | 4.7 steps/s
+Step  10000 | loss=5.3313 | task=5.3313 | flops_frac=49.90% | lambda=0.2645 | 4.7 steps/s
+  [EVAL] val_loss=5.3099 | val_acc=0.0117
+Step  10100 | loss=5.3380 | task=5.3380 | flops_frac=49.94% | lambda=0.2637 | 4.7 steps/s
+Step  10200 | loss=5.2570 | task=5.2570 | flops_frac=49.98% | lambda=0.2633 | 4.7 steps/s
+Step  10300 | loss=5.3676 | task=5.3676 | flops_frac=49.90% | lambda=0.2627 | 4.7 steps/s
+Step  10400 | loss=5.3091 | task=5.3091 | flops_frac=49.95% | lambda=0.2619 | 4.7 steps/s
+Step  10500 | loss=5.2669 | task=5.2669 | flops_frac=49.99% | lambda=0.2616 | 4.7 steps/s
+  [EVAL] val_loss=5.3063 | val_acc=0.0119
+Step  10600 | loss=5.3878 | task=5.3878 | flops_frac=49.91% | lambda=0.2609 | 4.7 steps/s
+Step  10700 | loss=5.3255 | task=5.3255 | flops_frac=49.96% | lambda=0.2602 | 4.7 steps/s
+Step  10800 | loss=5.3583 | task=5.3583 | flops_frac=50.00% | lambda=0.2600 | 4.7 steps/s
+Step  10900 | loss=5.3130 | task=5.3130 | flops_frac=49.93% | lambda=0.2592 | 4.7 steps/s
+Step  11000 | loss=5.2937 | task=5.2937 | flops_frac=49.98% | lambda=0.2587 | 4.7 steps/s
+  [EVAL] val_loss=5.3018 | val_acc=0.0120
+Step  11100 | loss=5.3355 | task=5.3355 | flops_frac=49.91% | lambda=0.2582 | 4.7 steps/s
+Step  11200 | loss=5.2905 | task=5.2905 | flops_frac=49.95% | lambda=0.2575 | 4.7 steps/s
+Step  11300 | loss=5.2554 | task=5.2554 | flops_frac=49.96% | lambda=0.2573 | 4.7 steps/s
+Step  11400 | loss=5.3536 | task=5.3536 | flops_frac=49.94% | lambda=0.2565 | 4.7 steps/s
+Step  11500 | loss=5.2807 | task=5.2807 | flops_frac=49.99% | lambda=0.2561 | 4.7 steps/s
+  [EVAL] val_loss=5.2976 | val_acc=0.0117
+Step  11600 | loss=5.3158 | task=5.3158 | flops_frac=49.92% | lambda=0.2555 | 4.7 steps/s
+Step  11700 | loss=5.2700 | task=5.2700 | flops_frac=49.97% | lambda=0.2550 | 4.7 steps/s
+Step  11800 | loss=5.3697 | task=5.3697 | flops_frac=49.92% | lambda=0.2546 | 4.7 steps/s
+Step  11900 | loss=5.2807 | task=5.2807 | flops_frac=49.97% | lambda=0.2540 | 4.7 steps/s
+Step  12000 | loss=5.2946 | task=5.2946 | flops_frac=49.92% | lambda=0.2537 | 4.7 steps/s
+  [EVAL] val_loss=5.2936 | val_acc=0.0113
+Step  12100 | loss=5.3220 | task=5.3220 | flops_frac=49.97% | lambda=0.2531 | 4.7 steps/s
+Step  12200 | loss=5.2924 | task=5.2924 | flops_frac=49.92% | lambda=0.2527 | 4.7 steps/s
+Step  12300 | loss=5.4174 | task=5.4174 | flops_frac=49.97% | lambda=0.2521 | 4.7 steps/s
+Step  12400 | loss=5.3760 | task=5.3760 | flops_frac=49.92% | lambda=0.2518 | 4.7 steps/s
+Step  12500 | loss=5.2648 | task=5.2648 | flops_frac=49.97% | lambda=0.2512 | 4.7 steps/s
+  [EVAL] val_loss=5.2892 | val_acc=0.0110
+Step  12600 | loss=5.4198 | task=5.4198 | flops_frac=49.93% | lambda=0.2508 | 4.7 steps/s
+Step  12700 | loss=5.3220 | task=5.3220 | flops_frac=49.98% | lambda=0.2504 | 4.7 steps/s
+Step  12800 | loss=5.3090 | task=5.3090 | flops_frac=49.94% | lambda=0.2499 | 4.7 steps/s
+Step  12900 | loss=5.2958 | task=5.2958 | flops_frac=49.99% | lambda=0.2495 | 4.7 steps/s
+Step  13000 | loss=5.2567 | task=5.2567 | flops_frac=49.95% | lambda=0.2490 | 4.7 steps/s
+  [EVAL] val_loss=5.2847 | val_acc=0.0115
+Step  13100 | loss=5.3094 | task=5.3094 | flops_frac=49.96% | lambda=0.2488 | 4.7 steps/s
+Step  13200 | loss=5.3026 | task=5.3026 | flops_frac=49.96% | lambda=0.2482 | 4.7 steps/s
+Step  13300 | loss=5.2908 | task=5.2908 | flops_frac=49.93% | lambda=0.2479 | 4.7 steps/s
+Step  13400 | loss=5.3253 | task=5.3253 | flops_frac=49.99% | lambda=0.2475 | 4.7 steps/s
+Step  13500 | loss=5.3637 | task=5.3637 | flops_frac=49.95% | lambda=0.2470 | 4.7 steps/s
+  [EVAL] val_loss=5.2789 | val_acc=0.0106
+Step  13600 | loss=5.2213 | task=5.2213 | flops_frac=49.95% | lambda=0.2467 | 4.7 steps/s
+Step  13700 | loss=5.3572 | task=5.3572 | flops_frac=49.97% | lambda=0.2462 | 4.7 steps/s
+Step  13800 | loss=5.2654 | task=5.2654 | flops_frac=49.94% | lambda=0.2458 | 4.7 steps/s
+Step  13900 | loss=5.3174 | task=5.3174 | flops_frac=49.99% | lambda=0.2455 | 4.7 steps/s
+Step  14000 | loss=5.2761 | task=5.2761 | flops_frac=49.97% | lambda=0.2450 | 4.7 steps/s
+  [EVAL] val_loss=5.2740 | val_acc=0.0109
+Step  14100 | loss=5.3503 | task=5.3503 | flops_frac=49.95% | lambda=0.2447 | 4.7 steps/s
+Step  14200 | loss=5.3058 | task=5.3058 | flops_frac=49.94% | lambda=0.2444 | 4.7 steps/s
+Step  14300 | loss=5.2633 | task=5.2633 | flops_frac=49.98% | lambda=0.2440 | 4.7 steps/s
+Step  14400 | loss=5.3124 | task=5.3124 | flops_frac=49.96% | lambda=0.2436 | 4.7 steps/s
+Step  14500 | loss=5.3284 | task=5.3284 | flops_frac=49.94% | lambda=0.2433 | 4.7 steps/s
+  [EVAL] val_loss=5.2691 | val_acc=0.0113
+Step  14600 | loss=5.2995 | task=5.2995 | flops_frac=50.00% | lambda=0.2430 | 4.7 steps/s
+Step  14700 | loss=5.3328 | task=5.3328 | flops_frac=49.98% | lambda=0.2426 | 4.7 steps/s
+Step  14800 | loss=5.2732 | task=5.2732 | flops_frac=49.97% | lambda=0.2423 | 4.7 steps/s
+Step  14900 | loss=5.2961 | task=5.2961 | flops_frac=49.95% | lambda=0.2420 | 4.7 steps/s
+Step  15000 | loss=5.2852 | task=5.2852 | flops_frac=49.95% | lambda=0.2417 | 4.7 steps/s
+  [EVAL] val_loss=5.2642 | val_acc=0.0113
+Step  15100 | loss=5.2879 | task=5.2879 | flops_frac=49.98% | lambda=0.2414 | 4.7 steps/s
+Step  15200 | loss=5.2898 | task=5.2898 | flops_frac=49.98% | lambda=0.2410 | 4.7 steps/s
+Step  15300 | loss=5.2528 | task=5.2528 | flops_frac=49.97% | lambda=0.2406 | 4.7 steps/s
+Step  15400 | loss=5.2578 | task=5.2578 | flops_frac=49.96% | lambda=0.2404 | 4.7 steps/s
+Step  15500 | loss=5.2921 | task=5.2921 | flops_frac=49.95% | lambda=0.2401 | 4.7 steps/s
+  [EVAL] val_loss=5.2591 | val_acc=0.0117
+Step  15600 | loss=5.2221 | task=5.2221 | flops_frac=49.95% | lambda=0.2398 | 4.7 steps/s
+Step  15700 | loss=5.2404 | task=5.2404 | flops_frac=49.98% | lambda=0.2395 | 4.7 steps/s
+Step  15800 | loss=5.1934 | task=5.1934 | flops_frac=49.99% | lambda=0.2392 | 4.7 steps/s
+Step  15900 | loss=5.2726 | task=5.2726 | flops_frac=49.98% | lambda=0.2388 | 4.7 steps/s
+Step  16000 | loss=5.2544 | task=5.2544 | flops_frac=49.97% | lambda=0.2385 | 4.7 steps/s
+  [EVAL] val_loss=5.2519 | val_acc=0.0130
+Step  16100 | loss=5.1792 | task=5.1792 | flops_frac=49.97% | lambda=0.2382 | 4.7 steps/s
+Step  16200 | loss=5.2709 | task=5.2709 | flops_frac=49.96% | lambda=0.2379 | 4.7 steps/s
+Step  16300 | loss=5.2910 | task=5.2910 | flops_frac=49.96% | lambda=0.2377 | 4.7 steps/s
+Step  16400 | loss=5.3139 | task=5.3139 | flops_frac=49.96% | lambda=0.2374 | 4.7 steps/s
+Step  16500 | loss=5.2365 | task=5.2365 | flops_frac=49.96% | lambda=0.2371 | 4.7 steps/s
+  [EVAL] val_loss=5.2464 | val_acc=0.0121
+Step  16600 | loss=5.2845 | task=5.2845 | flops_frac=49.96% | lambda=0.2368 | 4.7 steps/s
+Step  16700 | loss=5.2693 | task=5.2693 | flops_frac=49.96% | lambda=0.2366 | 4.7 steps/s
+Step  16800 | loss=5.2981 | task=5.2981 | flops_frac=49.96% | lambda=0.2363 | 4.7 steps/s
+Step  16900 | loss=5.2451 | task=5.2451 | flops_frac=49.96% | lambda=0.2361 | 4.7 steps/s
+Step  17000 | loss=5.2647 | task=5.2647 | flops_frac=49.97% | lambda=0.2358 | 4.7 steps/s
+  [EVAL] val_loss=5.2399 | val_acc=0.0126
+Step  17100 | loss=5.2490 | task=5.2490 | flops_frac=49.97% | lambda=0.2355 | 4.7 steps/s
+Step  17200 | loss=5.2244 | task=5.2244 | flops_frac=49.97% | lambda=0.2353 | 4.7 steps/s
+Step  17300 | loss=5.1817 | task=5.1817 | flops_frac=49.98% | lambda=0.2350 | 4.7 steps/s
+Step  17400 | loss=5.2277 | task=5.2277 | flops_frac=49.99% | lambda=0.2348 | 4.7 steps/s
+Step  17500 | loss=5.2781 | task=5.2781 | flops_frac=50.00% | lambda=0.2346 | 4.7 steps/s
+  [EVAL] val_loss=5.2346 | val_acc=0.0131
+Step  17600 | loss=5.2177 | task=5.2177 | flops_frac=50.00% | lambda=0.2344 | 4.7 steps/s
+Step  17700 | loss=5.1870 | task=5.1870 | flops_frac=49.97% | lambda=0.2342 | 4.7 steps/s
+Step  17800 | loss=5.3030 | task=5.3030 | flops_frac=49.97% | lambda=0.2339 | 4.7 steps/s
+Step  17900 | loss=5.3221 | task=5.3221 | flops_frac=49.97% | lambda=0.2337 | 4.7 steps/s
+Step  18000 | loss=5.2025 | task=5.2025 | flops_frac=49.98% | lambda=0.2335 | 4.7 steps/s
+  [EVAL] val_loss=5.2282 | val_acc=0.0135
+Step  18100 | loss=5.2820 | task=5.2820 | flops_frac=50.00% | lambda=0.2333 | 4.7 steps/s
+Step  18200 | loss=5.1921 | task=5.1921 | flops_frac=49.97% | lambda=0.2331 | 4.7 steps/s
+Step  18300 | loss=5.2027 | task=5.2027 | flops_frac=49.97% | lambda=0.2328 | 4.7 steps/s
+Step  18400 | loss=5.2077 | task=5.2077 | flops_frac=49.98% | lambda=0.2326 | 4.7 steps/s
+Step  18500 | loss=5.2464 | task=5.2464 | flops_frac=49.99% | lambda=0.2324 | 4.7 steps/s
+  [EVAL] val_loss=5.2223 | val_acc=0.0134
+Step  18600 | loss=5.2600 | task=5.2600 | flops_frac=49.98% | lambda=0.2322 | 4.7 steps/s
+Step  18700 | loss=5.2089 | task=5.2089 | flops_frac=49.97% | lambda=0.2320 | 4.7 steps/s
+Step  18800 | loss=5.2177 | task=5.2177 | flops_frac=49.98% | lambda=0.2317 | 4.7 steps/s
+Step  18900 | loss=5.1964 | task=5.1964 | flops_frac=50.00% | lambda=0.2316 | 4.7 steps/s
+Step  19000 | loss=5.2570 | task=5.2570 | flops_frac=49.97% | lambda=0.2314 | 4.7 steps/s
+  [EVAL] val_loss=5.2159 | val_acc=0.0146
+Step  19100 | loss=5.1717 | task=5.1717 | flops_frac=49.99% | lambda=0.2312 | 4.6 steps/s
+Step  19200 | loss=5.1916 | task=5.1916 | flops_frac=49.99% | lambda=0.2310 | 4.7 steps/s
+Step  19300 | loss=5.2169 | task=5.2169 | flops_frac=49.98% | lambda=0.2308 | 4.7 steps/s
+Step  19400 | loss=5.2826 | task=5.2826 | flops_frac=49.99% | lambda=0.2307 | 4.7 steps/s
+Step  19500 | loss=5.2369 | task=5.2369 | flops_frac=49.98% | lambda=0.2305 | 4.7 steps/s
+  [EVAL] val_loss=5.2093 | val_acc=0.0154
+Step  19600 | loss=5.2571 | task=5.2571 | flops_frac=50.00% | lambda=0.2303 | 4.6 steps/s
+Step  19700 | loss=5.1496 | task=5.1496 | flops_frac=49.97% | lambda=0.2301 | 4.7 steps/s
+Step  19800 | loss=5.1753 | task=5.1753 | flops_frac=50.00% | lambda=0.2300 | 4.7 steps/s
+Step  19900 | loss=5.1962 | task=5.1962 | flops_frac=49.98% | lambda=0.2298 | 4.7 steps/s
+Step  20000 | loss=5.2058 | task=5.2058 | flops_frac=49.98% | lambda=0.2296 | 4.7 steps/s
+  [EVAL] val_loss=5.2033 | val_acc=0.0158
+Step  20100 | loss=5.1729 | task=5.1729 | flops_frac=49.99% | lambda=0.2295 | 4.6 steps/s
+Step  20200 | loss=5.2150 | task=5.2150 | flops_frac=49.98% | lambda=0.2293 | 4.7 steps/s
+Step  20300 | loss=5.1835 | task=5.1835 | flops_frac=49.98% | lambda=0.2292 | 4.7 steps/s
+Step  20400 | loss=5.2686 | task=5.2686 | flops_frac=49.99% | lambda=0.2290 | 4.7 steps/s
+Step  20500 | loss=5.2340 | task=5.2340 | flops_frac=49.99% | lambda=0.2289 | 4.7 steps/s
+  [EVAL] val_loss=5.1968 | val_acc=0.0164
+Step  20600 | loss=5.2359 | task=5.2359 | flops_frac=49.98% | lambda=0.2287 | 4.6 steps/s
+Step  20700 | loss=5.2017 | task=5.2017 | flops_frac=49.99% | lambda=0.2286 | 4.7 steps/s
+Step  20800 | loss=5.1820 | task=5.1820 | flops_frac=49.99% | lambda=0.2284 | 4.7 steps/s
+Step  20900 | loss=5.2295 | task=5.2295 | flops_frac=49.98% | lambda=0.2283 | 4.7 steps/s
+Step  21000 | loss=5.2395 | task=5.2395 | flops_frac=49.98% | lambda=0.2281 | 4.7 steps/s
+  [EVAL] val_loss=5.1902 | val_acc=0.0171
+Step  21100 | loss=5.1698 | task=5.1698 | flops_frac=49.98% | lambda=0.2280 | 4.6 steps/s
+Step  21200 | loss=5.1774 | task=5.1774 | flops_frac=49.98% | lambda=0.2279 | 4.6 steps/s
+Step  21300 | loss=5.1897 | task=5.1897 | flops_frac=49.98% | lambda=0.2278 | 4.7 steps/s
+Step  21400 | loss=5.1702 | task=5.1702 | flops_frac=49.98% | lambda=0.2277 | 4.7 steps/s
+Step  21500 | loss=5.1971 | task=5.1971 | flops_frac=49.99% | lambda=0.2275 | 4.7 steps/s
+  [EVAL] val_loss=5.1813 | val_acc=0.0177
+Step  21600 | loss=5.1418 | task=5.1418 | flops_frac=49.99% | lambda=0.2274 | 4.6 steps/s
+Step  21700 | loss=5.2157 | task=5.2157 | flops_frac=49.99% | lambda=0.2273 | 4.6 steps/s
+Step  21800 | loss=5.1568 | task=5.1568 | flops_frac=50.00% | lambda=0.2272 | 4.7 steps/s
+Step  21900 | loss=5.1609 | task=5.1609 | flops_frac=50.00% | lambda=0.2271 | 4.7 steps/s
+Step  22000 | loss=5.2140 | task=5.2140 | flops_frac=49.99% | lambda=0.2270 | 4.7 steps/s
+  [EVAL] val_loss=5.1738 | val_acc=0.0179
+Step  22100 | loss=5.2000 | task=5.2000 | flops_frac=49.99% | lambda=0.2269 | 4.6 steps/s
+Step  22200 | loss=5.1566 | task=5.1566 | flops_frac=50.00% | lambda=0.2268 | 4.6 steps/s
+Step  22300 | loss=5.2031 | task=5.2031 | flops_frac=49.99% | lambda=0.2267 | 4.7 steps/s
+Step  22400 | loss=5.1822 | task=5.1822 | flops_frac=49.99% | lambda=0.2266 | 4.7 steps/s
+Step  22500 | loss=5.1690 | task=5.1690 | flops_frac=49.99% | lambda=0.2265 | 4.7 steps/s
+  [EVAL] val_loss=5.1668 | val_acc=0.0183
+Step  22600 | loss=5.1664 | task=5.1664 | flops_frac=49.99% | lambda=0.2264 | 4.6 steps/s
+Step  22700 | loss=5.1570 | task=5.1570 | flops_frac=49.99% | lambda=0.2264 | 4.6 steps/s
+Step  22800 | loss=5.1114 | task=5.1114 | flops_frac=50.00% | lambda=0.2263 | 4.6 steps/s
+Step  22900 | loss=5.1327 | task=5.1327 | flops_frac=49.99% | lambda=0.2262 | 4.7 steps/s
+Step  23000 | loss=5.1387 | task=5.1387 | flops_frac=49.99% | lambda=0.2261 | 4.7 steps/s
+  [EVAL] val_loss=5.1591 | val_acc=0.0173
+Step  23100 | loss=5.1952 | task=5.1952 | flops_frac=49.99% | lambda=0.2260 | 4.6 steps/s
+Step  23200 | loss=5.1549 | task=5.1549 | flops_frac=50.00% | lambda=0.2260 | 4.6 steps/s
+Step  23300 | loss=5.1839 | task=5.1839 | flops_frac=50.00% | lambda=0.2259 | 4.6 steps/s
+Step  23400 | loss=5.1433 | task=5.1433 | flops_frac=49.99% | lambda=0.2258 | 4.7 steps/s
+Step  23500 | loss=5.1450 | task=5.1450 | flops_frac=50.00% | lambda=0.2258 | 4.7 steps/s
+  [EVAL] val_loss=5.1520 | val_acc=0.0175
+Step  23600 | loss=5.1608 | task=5.1608 | flops_frac=50.00% | lambda=0.2257 | 4.6 steps/s
+Step  23700 | loss=5.1924 | task=5.1924 | flops_frac=49.99% | lambda=0.2256 | 4.6 steps/s
+Step  23800 | loss=5.2056 | task=5.2056 | flops_frac=50.00% | lambda=0.2256 | 4.6 steps/s
+Step  23900 | loss=5.1872 | task=5.1872 | flops_frac=50.00% | lambda=0.2255 | 4.6 steps/s
+Step  24000 | loss=5.2077 | task=5.2077 | flops_frac=49.99% | lambda=0.2254 | 4.7 steps/s
+  [EVAL] val_loss=5.1449 | val_acc=0.0187
+Step  24100 | loss=5.1611 | task=5.1611 | flops_frac=50.00% | lambda=0.2254 | 4.6 steps/s
+Step  24200 | loss=5.1687 | task=5.1687 | flops_frac=49.99% | lambda=0.2253 | 4.6 steps/s
+Step  24300 | loss=5.2129 | task=5.2129 | flops_frac=49.99% | lambda=0.2253 | 4.6 steps/s
+Step  24400 | loss=5.1918 | task=5.1918 | flops_frac=50.00% | lambda=0.2252 | 4.6 steps/s
+Step  24500 | loss=5.1445 | task=5.1445 | flops_frac=49.99% | lambda=0.2252 | 4.6 steps/s
+  [EVAL] val_loss=5.1378 | val_acc=0.0189
+Step  24600 | loss=5.1808 | task=5.1808 | flops_frac=50.00% | lambda=0.2251 | 4.6 steps/s
+Step  24700 | loss=5.1947 | task=5.1947 | flops_frac=49.99% | lambda=0.2250 | 4.6 steps/s
+Step  24800 | loss=5.1530 | task=5.1530 | flops_frac=50.00% | lambda=0.2250 | 4.6 steps/s
+Step  24900 | loss=5.1275 | task=5.1275 | flops_frac=50.00% | lambda=0.2250 | 4.6 steps/s
+Step  25000 | loss=5.2023 | task=5.2023 | flops_frac=49.99% | lambda=0.2249 | 4.6 steps/s
+  [EVAL] val_loss=5.1302 | val_acc=0.0195
+Step  25100 | loss=5.1480 | task=5.1480 | flops_frac=49.99% | lambda=0.2249 | 4.6 steps/s
+Step  25200 | loss=5.1668 | task=5.1668 | flops_frac=50.00% | lambda=0.2248 | 4.6 steps/s
+Step  25300 | loss=5.0989 | task=5.0989 | flops_frac=50.00% | lambda=0.2248 | 4.6 steps/s
+Step  25400 | loss=5.1637 | task=5.1637 | flops_frac=50.00% | lambda=0.2247 | 4.6 steps/s
+Step  25500 | loss=5.1660 | task=5.1660 | flops_frac=50.00% | lambda=0.2247 | 4.6 steps/s
+  [EVAL] val_loss=5.1232 | val_acc=0.0202
+Step  25600 | loss=5.1291 | task=5.1291 | flops_frac=50.00% | lambda=0.2246 | 4.6 steps/s
+Step  25700 | loss=5.1720 | task=5.1720 | flops_frac=50.00% | lambda=0.2246 | 4.6 steps/s
+Step  25800 | loss=5.0116 | task=5.0116 | flops_frac=50.00% | lambda=0.2246 | 4.6 steps/s
+Step  25900 | loss=5.1162 | task=5.1162 | flops_frac=50.00% | lambda=0.2245 | 4.6 steps/s
+Step  26000 | loss=5.0850 | task=5.0850 | flops_frac=50.00% | lambda=0.2245 | 4.6 steps/s
+  [EVAL] val_loss=5.1150 | val_acc=0.0198
+Step  26100 | loss=5.1513 | task=5.1513 | flops_frac=50.00% | lambda=0.2245 | 4.6 steps/s
+Step  26200 | loss=5.0549 | task=5.0549 | flops_frac=49.99% | lambda=0.2244 | 4.6 steps/s
+Step  26300 | loss=5.1269 | task=5.1269 | flops_frac=49.99% | lambda=0.2244 | 4.6 steps/s
+Step  26400 | loss=5.1783 | task=5.1783 | flops_frac=50.00% | lambda=0.2243 | 4.6 steps/s
+Step  26500 | loss=5.0623 | task=5.0623 | flops_frac=50.00% | lambda=0.2243 | 4.6 steps/s
+  [EVAL] val_loss=5.1076 | val_acc=0.0205
+Step  26600 | loss=5.1223 | task=5.1223 | flops_frac=49.99% | lambda=0.2243 | 4.6 steps/s
+Step  26700 | loss=5.0417 | task=5.0417 | flops_frac=50.00% | lambda=0.2242 | 4.6 steps/s
+Step  26800 | loss=5.0495 | task=5.0495 | flops_frac=50.00% | lambda=0.2242 | 4.6 steps/s
+Step  26900 | loss=5.1484 | task=5.1484 | flops_frac=49.99% | lambda=0.2242 | 4.6 steps/s
+Step  27000 | loss=5.0616 | task=5.0616 | flops_frac=50.00% | lambda=0.2241 | 4.6 steps/s
+  [EVAL] val_loss=5.0989 | val_acc=0.0198
+Step  27100 | loss=4.9858 | task=4.9858 | flops_frac=50.00% | lambda=0.2241 | 4.6 steps/s
+Step  27200 | loss=5.1696 | task=5.1696 | flops_frac=50.00% | lambda=0.2241 | 4.6 steps/s
+Step  27300 | loss=5.1236 | task=5.1236 | flops_frac=50.00% | lambda=0.2241 | 4.6 steps/s
+Step  27400 | loss=5.0592 | task=5.0592 | flops_frac=50.00% | lambda=0.2240 | 4.6 steps/s
+Step  27500 | loss=5.1382 | task=5.1382 | flops_frac=50.00% | lambda=0.2240 | 4.6 steps/s
+  [EVAL] val_loss=5.0923 | val_acc=0.0204
+Step  27600 | loss=5.2386 | task=5.2386 | flops_frac=50.00% | lambda=0.2240 | 4.6 steps/s
+Step  27700 | loss=5.1397 | task=5.1397 | flops_frac=50.00% | lambda=0.2240 | 4.6 steps/s
+Step  27800 | loss=5.2456 | task=5.2456 | flops_frac=50.00% | lambda=0.2239 | 4.6 steps/s
+Step  27900 | loss=5.1364 | task=5.1364 | flops_frac=50.00% | lambda=0.2239 | 4.6 steps/s
+Step  28000 | loss=5.0713 | task=5.0713 | flops_frac=50.00% | lambda=0.2239 | 4.6 steps/s
+  [EVAL] val_loss=5.0855 | val_acc=0.0206
+Step  28100 | loss=5.0272 | task=5.0272 | flops_frac=50.00% | lambda=0.2239 | 4.6 steps/s
+Step  28200 | loss=5.0528 | task=5.0528 | flops_frac=50.00% | lambda=0.2238 | 4.6 steps/s
+Step  28300 | loss=5.0746 | task=5.0746 | flops_frac=50.00% | lambda=0.2238 | 4.6 steps/s
+Step  28400 | loss=5.0727 | task=5.0727 | flops_frac=50.00% | lambda=0.2238 | 4.6 steps/s
+Step  28500 | loss=5.0708 | task=5.0707 | flops_frac=50.00% | lambda=0.2238 | 4.6 steps/s
+  [EVAL] val_loss=5.0790 | val_acc=0.0208
+Step  28600 | loss=5.1582 | task=5.1582 | flops_frac=50.00% | lambda=0.2237 | 4.6 steps/s
+Step  28700 | loss=4.9905 | task=4.9905 | flops_frac=50.00% | lambda=0.2237 | 4.6 steps/s
+Step  28800 | loss=5.1604 | task=5.1604 | flops_frac=50.00% | lambda=0.2237 | 4.6 steps/s
+Step  28900 | loss=5.0982 | task=5.0982 | flops_frac=50.00% | lambda=0.2237 | 4.6 steps/s
+Step  29000 | loss=5.0276 | task=5.0276 | flops_frac=50.00% | lambda=0.2237 | 4.6 steps/s
+  [EVAL] val_loss=5.0728 | val_acc=0.0215
+Step  29100 | loss=5.1683 | task=5.1683 | flops_frac=50.00% | lambda=0.2237 | 4.6 steps/s
+Step  29200 | loss=5.1216 | task=5.1216 | flops_frac=50.00% | lambda=0.2236 | 4.6 steps/s
+Step  29300 | loss=5.0902 | task=5.0902 | flops_frac=50.00% | lambda=0.2236 | 4.6 steps/s
+Step  29400 | loss=5.0038 | task=5.0038 | flops_frac=50.00% | lambda=0.2236 | 4.6 steps/s
+Step  29500 | loss=5.1537 | task=5.1537 | flops_frac=50.00% | lambda=0.2236 | 4.6 steps/s
+  [EVAL] val_loss=5.0665 | val_acc=0.0220
+Step  29600 | loss=5.1119 | task=5.1119 | flops_frac=50.00% | lambda=0.2236 | 4.6 steps/s
+Step  29700 | loss=5.0193 | task=5.0193 | flops_frac=50.00% | lambda=0.2235 | 4.6 steps/s
+Step  29800 | loss=5.0751 | task=5.0751 | flops_frac=50.00% | lambda=0.2235 | 4.6 steps/s
+Step  29900 | loss=5.1560 | task=5.1560 | flops_frac=50.00% | lambda=0.2235 | 4.6 steps/s
+Step  30000 | loss=5.0165 | task=5.0165 | flops_frac=50.00% | lambda=0.2235 | 4.6 steps/s
+  [EVAL] val_loss=5.0607 | val_acc=0.0226
+Step  30100 | loss=4.9807 | task=4.9807 | flops_frac=50.00% | lambda=0.2235 | 4.6 steps/s
+Step  30200 | loss=5.0180 | task=5.0180 | flops_frac=50.00% | lambda=0.2235 | 4.6 steps/s
+Step  30300 | loss=5.0508 | task=5.0508 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  30400 | loss=5.1010 | task=5.1010 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  30500 | loss=5.0704 | task=5.0704 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+  [EVAL] val_loss=5.0543 | val_acc=0.0223
+Step  30600 | loss=4.9968 | task=4.9968 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  30700 | loss=5.0725 | task=5.0725 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  30800 | loss=5.0874 | task=5.0874 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  30900 | loss=4.9189 | task=4.9189 | flops_frac=50.00% | lambda=0.2234 | 4.6 steps/s
+Step  31000 | loss=5.0460 | task=5.0460 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+  [EVAL] val_loss=5.0471 | val_acc=0.0232
+Step  31100 | loss=5.0562 | task=5.0562 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  31200 | loss=5.1257 | task=5.1257 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  31300 | loss=4.9760 | task=4.9760 | flops_frac=49.99% | lambda=0.2233 | 4.6 steps/s
+Step  31400 | loss=5.1064 | task=5.1064 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+Step  31500 | loss=5.0489 | task=5.0489 | flops_frac=50.00% | lambda=0.2233 | 4.6 steps/s
+  [EVAL] val_loss=5.0416 | val_acc=0.0244
+Step  31600 | loss=5.0148 | task=5.0148 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  31700 | loss=5.0977 | task=5.0977 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  31800 | loss=5.0963 | task=5.0963 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  31900 | loss=4.9829 | task=4.9829 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  32000 | loss=5.0805 | task=5.0805 | flops_frac=50.00% | lambda=0.2232 | 4.7 steps/s
+  [EVAL] val_loss=5.0356 | val_acc=0.0245
+Step  32100 | loss=4.9941 | task=4.9941 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  32200 | loss=5.0186 | task=5.0186 | flops_frac=50.00% | lambda=0.2232 | 4.6 steps/s
+Step  32300 | loss=5.0628 | task=5.0628 | flops_frac=49.99% | lambda=0.2232 | 4.6 steps/s
+Step  32400 | loss=5.0101 | task=5.0101 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  32500 | loss=5.0810 | task=5.0810 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+  [EVAL] val_loss=5.0283 | val_acc=0.0262
+Step  32600 | loss=5.0375 | task=5.0375 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  32700 | loss=5.0036 | task=5.0036 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  32800 | loss=5.1882 | task=5.1882 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  32900 | loss=5.0070 | task=5.0070 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  33000 | loss=5.0400 | task=5.0400 | flops_frac=50.00% | lambda=0.2231 | 4.7 steps/s
+  [EVAL] val_loss=5.0219 | val_acc=0.0275
+Step  33100 | loss=5.0005 | task=5.0005 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  33200 | loss=5.0071 | task=5.0071 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  33300 | loss=5.0297 | task=5.0297 | flops_frac=50.00% | lambda=0.2231 | 4.6 steps/s
+Step  33400 | loss=5.0000 | task=5.0000 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  33500 | loss=5.0750 | task=5.0750 | flops_frac=50.00% | lambda=0.2230 | 4.7 steps/s
+  [EVAL] val_loss=5.0162 | val_acc=0.0272
+Step  33600 | loss=5.1221 | task=5.1221 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  33700 | loss=5.0755 | task=5.0755 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  33800 | loss=5.0010 | task=5.0010 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  33900 | loss=4.9956 | task=4.9956 | flops_frac=50.00% | lambda=0.2230 | 4.6 steps/s
+Step  34000 | loss=4.9401 | task=4.9401 | flops_frac=50.00% | lambda=0.2230 | 4.7 steps/s
+  [EVAL] val_loss=5.0101 | val_acc=0.0288
+Step  34100 | loss=5.0353 | task=5.0353 | flops_frac=50.00% | lambda=0.2230 | 4.7 steps/s
+Step  34200 | loss=4.8239 | task=4.8239 | flops_frac=50.00% | lambda=0.2230 | 4.7 steps/s
+Step  34300 | loss=4.9615 | task=4.9615 | flops_frac=50.00% | lambda=0.2230 | 4.7 steps/s
+Step  34400 | loss=5.0588 | task=5.0588 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+Step  34500 | loss=4.9831 | task=4.9831 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+  [EVAL] val_loss=5.0051 | val_acc=0.0289
+Step  34600 | loss=4.9524 | task=4.9524 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+Step  34700 | loss=5.0571 | task=5.0571 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+Step  34800 | loss=4.9319 | task=4.9319 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+Step  34900 | loss=4.9262 | task=4.9262 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+Step  35000 | loss=4.9961 | task=4.9961 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+  [EVAL] val_loss=4.9984 | val_acc=0.0300
+Step  35100 | loss=5.1121 | task=5.1121 | flops_frac=50.00% | lambda=0.2229 | 4.7 steps/s
+Step  35200 | loss=5.1131 | task=5.1131 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  35300 | loss=5.0048 | task=5.0048 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  35400 | loss=5.0533 | task=5.0533 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  35500 | loss=5.0259 | task=5.0259 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+  [EVAL] val_loss=4.9936 | val_acc=0.0309
+Step  35600 | loss=4.8228 | task=4.8228 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  35700 | loss=5.0558 | task=5.0558 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  35800 | loss=5.1397 | task=5.1397 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  35900 | loss=5.0279 | task=5.0279 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  36000 | loss=5.0819 | task=5.0819 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+  [EVAL] val_loss=4.9861 | val_acc=0.0325
+Step  36100 | loss=4.9336 | task=4.9336 | flops_frac=50.00% | lambda=0.2228 | 4.7 steps/s
+Step  36200 | loss=5.0243 | task=5.0243 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  36300 | loss=4.9646 | task=4.9646 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  36400 | loss=5.0133 | task=5.0133 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  36500 | loss=5.0674 | task=5.0674 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+  [EVAL] val_loss=4.9813 | val_acc=0.0310
+Step  36600 | loss=4.9733 | task=4.9733 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  36700 | loss=4.9208 | task=4.9208 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  36800 | loss=4.8685 | task=4.8685 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  36900 | loss=4.9138 | task=4.9138 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  37000 | loss=5.1008 | task=5.1008 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+  [EVAL] val_loss=4.9741 | val_acc=0.0329
+Step  37100 | loss=4.9140 | task=4.9140 | flops_frac=50.00% | lambda=0.2227 | 4.8 steps/s
+Step  37200 | loss=4.8868 | task=4.8868 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+Step  37300 | loss=5.1320 | task=5.1320 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+Step  37400 | loss=5.0235 | task=5.0235 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+Step  37500 | loss=4.9871 | task=4.9871 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+  [EVAL] val_loss=4.9696 | val_acc=0.0337
+Step  37600 | loss=4.9679 | task=4.9679 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+Step  37700 | loss=5.0372 | task=5.0372 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+Step  37800 | loss=4.9091 | task=4.9091 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+Step  37900 | loss=4.9505 | task=4.9505 | flops_frac=50.00% | lambda=0.2226 | 4.8 steps/s
+Step  38000 | loss=4.8806 | task=4.8806 | flops_frac=50.00% | lambda=0.2225 | 4.8 steps/s
+  [EVAL] val_loss=4.9661 | val_acc=0.0339
+Step  38100 | loss=5.0519 | task=5.0519 | flops_frac=50.00% | lambda=0.2225 | 4.8 steps/s
+Step  38200 | loss=5.0694 | task=5.0694 | flops_frac=50.00% | lambda=0.2225 | 4.8 steps/s
+Step  38300 | loss=4.8376 | task=4.8376 | flops_frac=50.00% | lambda=0.2225 | 4.8 steps/s
+Step  38400 | loss=5.0186 | task=5.0186 | flops_frac=50.00% | lambda=0.2225 | 4.8 steps/s
+Step  38500 | loss=4.9894 | task=4.9894 | flops_frac=50.00% | lambda=0.2225 | 4.9 steps/s
+  [EVAL] val_loss=4.9601 | val_acc=0.0349
+Step  38600 | loss=5.0016 | task=5.0016 | flops_frac=50.00% | lambda=0.2225 | 4.9 steps/s
+Step  38700 | loss=4.9712 | task=4.9712 | flops_frac=50.00% | lambda=0.2225 | 4.9 steps/s
+Step  38800 | loss=4.9739 | task=4.9739 | flops_frac=50.00% | lambda=0.2225 | 4.9 steps/s
+Step  38900 | loss=4.9802 | task=4.9802 | flops_frac=50.00% | lambda=0.2225 | 4.9 steps/s
+Step  39000 | loss=4.9740 | task=4.9740 | flops_frac=50.00% | lambda=0.2225 | 4.9 steps/s
+  [EVAL] val_loss=4.9530 | val_acc=0.0354
+Step  39100 | loss=4.8422 | task=4.8422 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  39200 | loss=4.8770 | task=4.8770 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  39300 | loss=5.0623 | task=5.0623 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  39400 | loss=4.8826 | task=4.8826 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  39500 | loss=4.9519 | task=4.9519 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+  [EVAL] val_loss=4.9483 | val_acc=0.0348
+Step  39600 | loss=4.9756 | task=4.9756 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  39700 | loss=4.8828 | task=4.8828 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  39800 | loss=4.8674 | task=4.8674 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  39900 | loss=5.0403 | task=5.0403 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  40000 | loss=4.9541 | task=4.9541 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+  [EVAL] val_loss=4.9441 | val_acc=0.0359
+Step  40100 | loss=4.8965 | task=4.8965 | flops_frac=50.00% | lambda=0.2224 | 4.9 steps/s
+Step  40200 | loss=4.8877 | task=4.8877 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  40300 | loss=5.0522 | task=5.0522 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  40400 | loss=4.9883 | task=4.9883 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  40500 | loss=4.9766 | task=4.9766 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+  [EVAL] val_loss=4.9376 | val_acc=0.0384
+Step  40600 | loss=4.8322 | task=4.8322 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  40700 | loss=4.9314 | task=4.9314 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  40800 | loss=4.8621 | task=4.8621 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  40900 | loss=5.0131 | task=5.0131 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  41000 | loss=4.9416 | task=4.9416 | flops_frac=50.00% | lambda=0.2223 | 5.0 steps/s
+  [EVAL] val_loss=4.9329 | val_acc=0.0386
+Step  41100 | loss=4.8916 | task=4.8916 | flops_frac=50.00% | lambda=0.2223 | 4.9 steps/s
+Step  41200 | loss=5.0382 | task=5.0382 | flops_frac=50.00% | lambda=0.2223 | 5.0 steps/s
+Step  41300 | loss=4.8712 | task=4.8712 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  41400 | loss=4.9561 | task=4.9561 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  41500 | loss=4.9403 | task=4.9403 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+  [EVAL] val_loss=4.9264 | val_acc=0.0400
+Step  41600 | loss=4.8562 | task=4.8562 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  41700 | loss=4.8095 | task=4.8095 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  41800 | loss=4.9425 | task=4.9425 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  41900 | loss=5.0251 | task=5.0251 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  42000 | loss=4.8202 | task=4.8202 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+  [EVAL] val_loss=4.9210 | val_acc=0.0401
+Step  42100 | loss=4.8852 | task=4.8852 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  42200 | loss=4.9293 | task=4.9293 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  42300 | loss=4.8857 | task=4.8857 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  42400 | loss=4.8332 | task=4.8332 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+Step  42500 | loss=5.0751 | task=5.0751 | flops_frac=50.00% | lambda=0.2222 | 5.0 steps/s
+  [EVAL] val_loss=4.9176 | val_acc=0.0400
+Step  42600 | loss=4.9812 | task=4.9812 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  42700 | loss=4.8145 | task=4.8145 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  42800 | loss=4.8708 | task=4.8708 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  42900 | loss=4.9788 | task=4.9788 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43000 | loss=4.9829 | task=4.9829 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+  [EVAL] val_loss=4.9104 | val_acc=0.0413
+Step  43100 | loss=4.9609 | task=4.9609 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43200 | loss=4.9030 | task=4.9030 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43300 | loss=4.8274 | task=4.8274 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43400 | loss=4.8641 | task=4.8641 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43500 | loss=4.9323 | task=4.9323 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+  [EVAL] val_loss=4.9045 | val_acc=0.0410
+Step  43600 | loss=4.8731 | task=4.8731 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43700 | loss=4.6958 | task=4.6958 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43800 | loss=5.0219 | task=5.0219 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  43900 | loss=4.8274 | task=4.8274 | flops_frac=50.00% | lambda=0.2221 | 5.0 steps/s
+Step  44000 | loss=4.8308 | task=4.8308 | flops_frac=50.00% | lambda=0.2221 | 5.1 steps/s
+  [EVAL] val_loss=4.8979 | val_acc=0.0419
+Step  44100 | loss=4.9496 | task=4.9496 | flops_frac=50.00% | lambda=0.2220 | 5.1 steps/s
+Step  44200 | loss=4.9202 | task=4.9202 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  44300 | loss=4.8834 | task=4.8834 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  44400 | loss=4.9927 | task=4.9927 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  44500 | loss=4.8034 | task=4.8034 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+  [EVAL] val_loss=4.8920 | val_acc=0.0420
+Step  44600 | loss=4.8053 | task=4.8053 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  44700 | loss=4.7764 | task=4.7764 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  44800 | loss=4.8871 | task=4.8871 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  44900 | loss=4.9806 | task=4.9806 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  45000 | loss=4.9458 | task=4.9458 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+  [EVAL] val_loss=4.8854 | val_acc=0.0431
+Step  45100 | loss=4.8648 | task=4.8648 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  45200 | loss=4.7080 | task=4.7080 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  45300 | loss=4.8257 | task=4.8257 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  45400 | loss=4.8398 | task=4.8398 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+Step  45500 | loss=4.8135 | task=4.8135 | flops_frac=50.00% | lambda=0.2220 | 5.0 steps/s
+  [EVAL] val_loss=4.8803 | val_acc=0.0431
+Step  45600 | loss=4.8431 | task=4.8431 | flops_frac=50.00% | lambda=0.2219 | 5.0 steps/s
+Step  45700 | loss=4.8868 | task=4.8868 | flops_frac=50.00% | lambda=0.2219 | 5.0 steps/s
+Step  45800 | loss=4.7618 | task=4.7618 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  45900 | loss=4.8827 | task=4.8827 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46000 | loss=4.8627 | task=4.8627 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+  [EVAL] val_loss=4.8757 | val_acc=0.0416
+Step  46100 | loss=4.8378 | task=4.8378 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46200 | loss=4.9336 | task=4.9336 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46300 | loss=4.7954 | task=4.7954 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46400 | loss=4.9525 | task=4.9525 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46500 | loss=4.8609 | task=4.8609 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+  [EVAL] val_loss=4.8699 | val_acc=0.0410
+Step  46600 | loss=4.7367 | task=4.7367 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46700 | loss=4.7028 | task=4.7028 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46800 | loss=4.7646 | task=4.7646 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  46900 | loss=4.8486 | task=4.8486 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  47000 | loss=4.7521 | task=4.7521 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+  [EVAL] val_loss=4.8630 | val_acc=0.0421
+Step  47100 | loss=4.7378 | task=4.7378 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  47200 | loss=4.7610 | task=4.7610 | flops_frac=50.00% | lambda=0.2219 | 4.9 steps/s
+Step  47300 | loss=4.8614 | task=4.8614 | flops_frac=50.00% | lambda=0.2218 | 4.9 steps/s
+Step  47400 | loss=4.8602 | task=4.8602 | flops_frac=50.00% | lambda=0.2218 | 4.9 steps/s
+Step  47500 | loss=4.9360 | task=4.9360 | flops_frac=50.00% | lambda=0.2218 | 4.9 steps/s
+  [EVAL] val_loss=4.8557 | val_acc=0.0420
+Step  47600 | loss=4.7141 | task=4.7141 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  47700 | loss=4.8590 | task=4.8590 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  47800 | loss=4.8797 | task=4.8797 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  47900 | loss=4.9003 | task=4.9003 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48000 | loss=4.8230 | task=4.8230 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+  [EVAL] val_loss=4.8483 | val_acc=0.0435
+Step  48100 | loss=4.9941 | task=4.9941 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48200 | loss=4.7851 | task=4.7851 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48300 | loss=4.8062 | task=4.8062 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48400 | loss=4.8837 | task=4.8837 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48500 | loss=4.7421 | task=4.7421 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+  [EVAL] val_loss=4.8434 | val_acc=0.0444
+Step  48600 | loss=4.8663 | task=4.8663 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48700 | loss=4.8547 | task=4.8547 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48800 | loss=4.6214 | task=4.6214 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  48900 | loss=4.7474 | task=4.7474 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  49000 | loss=4.7833 | task=4.7833 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+  [EVAL] val_loss=4.8369 | val_acc=0.0447
+Step  49100 | loss=4.8146 | task=4.8146 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  49200 | loss=4.7674 | task=4.7674 | flops_frac=50.00% | lambda=0.2218 | 4.8 steps/s
+Step  49300 | loss=4.8151 | task=4.8151 | flops_frac=50.00% | lambda=0.2217 | 4.8 steps/s
+Step  49400 | loss=4.4562 | task=4.4562 | flops_frac=50.00% | lambda=0.2217 | 4.8 steps/s
+Step  49500 | loss=4.6691 | task=4.6691 | flops_frac=50.00% | lambda=0.2217 | 4.8 steps/s
+  [EVAL] val_loss=4.8273 | val_acc=0.0462
+Step  49600 | loss=4.6439 | task=4.6439 | flops_frac=50.00% | lambda=0.2217 | 4.7 steps/s
+Step  49700 | loss=4.8300 | task=4.8300 | flops_frac=50.00% | lambda=0.2217 | 4.7 steps/s
+Step  49800 | loss=4.6992 | task=4.6992 | flops_frac=50.00% | lambda=0.2217 | 4.7 steps/s
+Step  49900 | loss=4.8293 | task=4.8293 | flops_frac=50.00% | lambda=0.2217 | 4.7 steps/s
+
+Training complete in 10548.3s
+
+Final accuracy: 0.0453
+Final lambda:   0.2217
+Final FLOPs:    177,415,680 (26% of dense)
+Mask logit distributions (evidence of uniform collapse):
+  Layer 0: mean=1.17 std=3.69 range=[-6.11, 11.21] active=47%
+  Layer 1: mean=2.91 std=2.67 range=[-3.84, 8.57] active=84%
+  Layer 2: mean=0.98 std=3.82 range=[-5.41, 11.63] active=44%
+  Layer 3: mean=3.12 std=2.63 range=[-2.94, 8.22] active=86%
+  Layer 4: mean=1.74 std=3.81 range=[-7.73, 13.54] active=58%
+  Layer 5: mean=2.81 std=2.57 range=[-3.07, 8.58] active=83%
+  Layer 6: mean=1.14 std=3.84 range=[-6.27, 11.72] active=48%
+  Layer 7: mean=2.73 std=2.57 range=[-2.74, 8.32] active=83%
+  Layer 8: mean=-2.05 std=2.40 range=[-5.87, 7.44] active=11%
+  Layer 9: mean=0.29 std=2.31 range=[-3.33, 5.80] active=44%
+  Layer 10: mean=2.06 std=3.58 range=[-8.01, 11.34] active=65%
+  Layer 11: mean=3.05 std=2.55 range=[-3.23, 9.15] active=85%
+  Layer 12: mean=-0.00 std=2.80 range=[-4.63, 8.58] active=37%
+  Layer 13: mean=2.18 std=2.32 range=[-2.61, 7.98] active=80%
+  Layer 14: mean=-2.58 std=1.21 range=[-5.12, 2.74] active=4%
+  Layer 15: mean=-1.00 std=1.27 range=[-3.49, 3.26] active=19%
+  Layer 16: mean=1.52 std=3.73 range=[-6.99, 12.38] active=55%
+  Layer 17: mean=3.17 std=2.90 range=[-2.80, 9.38] active=86%
+  Layer 18: mean=1.17 std=3.35 range=[-7.37, 11.24] active=52%
+  Layer 19: mean=2.54 std=2.37 range=[-5.34, 7.73] active=84%
+  Layer 20: mean=-1.80 std=1.38 range=[-4.32, 3.15] active=10%
+  Layer 21: mean=-0.36 std=1.17 range=[-2.98, 2.49] active=36%
+  Layer 22: mean=1.45 std=3.80 range=[-5.96, 11.15] active=51%
+  Layer 23: mean=3.17 std=2.57 range=[-1.85, 8.25] active=88%
+  Layer 24: mean=1.60 std=3.87 range=[-9.02, 11.98] active=52%
+  Layer 25: mean=3.23 std=2.95 range=[-4.69, 9.64] active=82%
+  Layer 26: mean=-1.44 std=1.03 range=[-3.88, 1.96] active=10%
+  Layer 27: mean=-0.35 std=0.89 range=[-2.15, 1.76] active=33%
+  Layer 28: mean=1.16 std=3.24 range=[-7.46, 9.23] active=52%
+  Layer 29: mean=2.56 std=2.32 range=[-3.12, 7.81] active=88%
+  Layer 30: mean=-0.25 std=3.10 range=[-6.23, 9.11] active=28%
+  Layer 31: mean=2.26 std=2.69 range=[-2.76, 7.40] active=75%
+Results saved to /home/sweilam/Research/KaleidoNet/results/convergence/lagrangian_tiny_imagenet_seed5.json
+  [lagrangian/tiny_imagenet/seed5] OK in 10586s  acc=0.0453
+
+============================================================
+Convergence Training Summary
+============================================================
+  Completed: 2/2  (skipped: 0, failed: 0)
+  Wall time: 356.4 min
+    lagrangian/tiny_imagenet/seed4           OK (10795s)  acc=0.0432
+    lagrangian/tiny_imagenet/seed5           OK (10586s)  acc=0.0453
+
+Run log saved to /home/sweilam/Research/KaleidoNet/results/convergence/run_log.json

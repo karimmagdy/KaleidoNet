@@ -1,8 +1,32 @@
 [
   {
-    "tag": "cubic_only/cifar100/seed9",
+    "tag": "b1_cubic/tiny_imagenet/seed1",
     "status": "ok",
-    "time_s": 1426.864784002304,
-    "val_accuracy": 0.3022
+    "time_s": 8381.47433924675,
+    "val_accuracy": 0.3976
+  },
+  {
+    "tag": "b1_cubic/tiny_imagenet/seed2",
+    "status": "ok",
+    "time_s": 8466.625796318054,
+    "val_accuracy": 0.3987
+  },
+  {
+    "tag": "b1_cubic/tiny_imagenet/seed3",
+    "status": "ok",
+    "time_s": 8765.600775718689,
+    "val_accuracy": 0.4007
+  },
+  {
+    "tag": "b1_cubic/tiny_imagenet/seed4",
+    "status": "ok",
+    "time_s": 7905.47008061409,
+    "val_accuracy": 0.4038
+  },
+  {
+    "tag": "b1_cubic/tiny_imagenet/seed5",
+    "status": "ok",
+    "time_s": 7737.756411790848,
+    "val_accuracy": 0.4044
   }
 ]

@@ -56,27 +56,32 @@ METHOD_LABELS = {
 }
 
 
-def load_results(method: str, dataset: str) -> list[dict]:
-    """Load all per-seed JSONs for a (method, dataset)."""
-    seeds = []
-    for seed in (1, 2, 3):
+# ponytail: explicit seed list, not a glob — results/convergence/ also holds a stray
+# cubic_only_cifar100_seed9.json that a glob would silently fold into one cell's n.
+SEEDS = (1, 2, 3, 4, 5)
+
+
+def load_results(method: str, dataset: str) -> dict[int, dict]:
+    """Load per-seed JSONs for a (method, dataset), keyed by seed id."""
+    out: dict[int, dict] = {}
+    for seed in SEEDS:
         p = RESULTS_DIR / f"{method}_{dataset}_seed{seed}.json"
         if p.exists():
             with open(p) as f:
-                seeds.append(json.load(f))
-    return seeds
+                out[seed] = json.load(f)
+    return out
 
 
-def get_accuracy(results: list[dict]) -> np.ndarray:
-    """Extract val_accuracy across seeds (in percent)."""
-    accs = []
-    for r in results:
+def get_accuracy(results: dict[int, dict]) -> dict[int, float]:
+    """Extract val_accuracy per seed (in percent), keyed by seed id."""
+    accs: dict[int, float] = {}
+    for seed, r in results.items():
         a = r.get("val_accuracy") or r.get("accuracy") or r.get("final_accuracy")
         if a is None:
             continue
         # already in [0,1]? Convert to percent
-        accs.append(a * 100 if a < 1.5 else a)
-    return np.array(accs, dtype=float)
+        accs[seed] = a * 100 if a < 1.5 else a
+    return accs
 
 
 def bootstrap_ci(x: np.ndarray, n_boot: int = 10_000, alpha: float = 0.05, seed: int = 0) -> tuple[float, float]:
@@ -118,21 +123,31 @@ def aggregate(methods: list[str], datasets: list[str], reference: str = "kaleido
         ref_acc = get_accuracy(load_results(reference, ds))
         for m in methods:
             seeds_acc = get_accuracy(load_results(m, ds))
+            vals = np.array([seeds_acc[s] for s in sorted(seeds_acc)], dtype=float)
             entry: dict = {
-                "n_seeds": int(len(seeds_acc)),
-                "mean": float(seeds_acc.mean()) if len(seeds_acc) else float("nan"),
-                "std": float(seeds_acc.std(ddof=1)) if len(seeds_acc) > 1 else float("nan"),
-                "raw": seeds_acc.tolist(),
+                "n_seeds": int(len(vals)),
+                "seeds": sorted(seeds_acc),
+                "mean": float(vals.mean()) if len(vals) else float("nan"),
+                "std": float(vals.std(ddof=1)) if len(vals) > 1 else float("nan"),
+                "raw": {str(s): seeds_acc[s] for s in sorted(seeds_acc)},
             }
-            if len(seeds_acc) > 0:
-                lo, hi = bootstrap_ci(seeds_acc, n_boot=10_000, seed=42)
+            if len(vals) > 0:
+                lo, hi = bootstrap_ci(vals, n_boot=10_000, seed=42)
                 entry["ci95_lo"] = lo
                 entry["ci95_hi"] = hi
-            if m != reference and len(seeds_acc) == len(ref_acc) and len(ref_acc) > 1:
-                t, p = paired_t(seeds_acc, ref_acc)
+            # Pair on the seeds both arms actually ran, matched by seed id — arms no
+            # longer have identical seed sets, so pairing by list position would
+            # silently compare seed 5 against seed 3.
+            common = sorted(set(seeds_acc) & set(ref_acc))
+            if m != reference and len(common) > 1:
+                a = np.array([seeds_acc[s] for s in common], dtype=float)
+                b = np.array([ref_acc[s] for s in common], dtype=float)
+                t, p = paired_t(a, b)
+                entry["paired_seeds"] = common
+                entry["paired_n"] = len(common)
                 entry["paired_t_vs_" + reference] = t
                 entry["p_value_vs_" + reference] = p
-                entry["cohens_d_vs_" + reference] = cohens_d(seeds_acc, ref_acc)
+                entry["cohens_d_vs_" + reference] = cohens_d(a, b)
             out[ds][m] = entry
     return out
 
@@ -171,7 +186,9 @@ def latex_table(stats: dict, methods: list[str], datasets: list[str], caption: s
             mean = entry.get("mean", float("nan"))
             std = entry.get("std", float("nan"))
             p = entry.get("p_value_vs_" + reference)
-            mean_cell = "---" if np.isnan(mean) else f"${mean:.2f}\\pm{std:.2f}$"
+            n_cell = entry.get("n_seeds", 0)
+            mean_cell = ("---" if np.isnan(mean)
+                         else f"${mean:.2f}\\pm{std:.2f}$~{{\\scriptsize$(n{{=}}{n_cell})$}}")
             if m == reference:
                 p_cell = "---"  # reference vs itself
             elif p is None or np.isnan(p):
@@ -210,7 +227,9 @@ def print_table_summary(stats: dict, methods: list[str], datasets: list[str], re
                     p_str = "p<0.001"
                 else:
                     p_str = f"p={p:.3f}"
-                cell = f"{mean:5.2f} ± {std:.2f} {p_str}"
+                pn = e.get("paired_n")
+                pn_str = f",pair={pn}" if pn is not None and pn != n else ""
+                cell = f"{mean:5.2f} ± {std:.2f} (n={n}{pn_str}) {p_str}"
             cells.append(f"{cell:<25}")
         print(f"{METHOD_LABELS.get(m, m):<35} | " + " | ".join(cells))
 
@@ -229,15 +248,17 @@ def main():
     targets = []
     if args.table in ("main", "both"):
         targets.append(("main", MAIN_METHODS,
-                        "Main comparison with statistical significance (50{,}000 steps, 3 seeds, "
-                        "mean $\\pm$ std). $p$ values are paired $t$-tests vs.\\ KaleidoNet across the "
-                        "matched seeds. With 3 seeds the test is underpowered; we report $p<0.05$ as "
-                        "indicative rather than confirmatory.",
+                        "Main comparison with statistical significance (50{,}000 steps, "
+                        "mean $\\pm$ std; per-cell seed count $n$ shown). $p$ values are paired "
+                        "$t$-tests vs.\\ KaleidoNet over the seeds both arms ran. Where $n=3$ the "
+                        "test is underpowered; we report $p<0.05$ as indicative rather than "
+                        "confirmatory.",
                         "tab:main_stats"))
     if args.table in ("ablation", "both"):
         targets.append(("ablation", ABLATION_METHODS,
-                        "Schedule add-on ablation at convergence (50{,}000 steps, 3 seeds, "
-                        "mean $\\pm$ std). $p$ values are paired $t$-tests vs.\\ KaleidoNet (full).",
+                        "Schedule add-on ablation at convergence (50{,}000 steps, mean $\\pm$ std; "
+                        "per-cell seed count $n$ shown). $p$ values are paired $t$-tests vs.\\ "
+                        "KaleidoNet (full) over the seeds both arms ran.",
                         "tab:ablation_schedule"))
 
     all_stats = {}

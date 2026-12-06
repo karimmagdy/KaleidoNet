@@ -51,6 +51,8 @@ from experiments.baselines.lagrangian_pruning import (
 
 ALL_METHODS = [
     "dense", "magnitude", "random", "linear", "lagrangian", "kaleidonet",
+    "ungated",        # B2: ungated projected primal-dual (R2 #2 / R6 #4)
+    "b1_lagrangian", "b1_cubic",   # B1: matched-confound rerun (R2 #3 / R6 #1)
     # Ablation variants of KaleidoNet (cubic schedule, with each add-on toggled)
     "cubic_only",     # cubic schedule only (no gradient masking, no dual-rate)
     "masking_only",   # cubic + gradient masking (no dual-rate)
@@ -91,7 +93,24 @@ def get_loaders(dataset: str, batch_size: int = 64, data_dir: str | None = None)
         raise ValueError(f"Unknown dataset: {dataset}")
 
 
+# B1 (R2 #3): per-layer minimum-width floor, as a fraction of each elastic
+# layer's out_features, applied to BOTH arms. Set via KN_MIN_WIDTH_FRAC.
+# 0.10 gives 77/768 and 19/192, both well under the schedule's 30% operating
+# point, so the floor binds only on layers heading to death and never dictates
+# the allocation the penalty is supposed to choose. Default 0 = original.
+MIN_WIDTH_FRAC = float(os.environ.get("KN_MIN_WIDTH_FRAC", "0"))
+
+
 def build_model(num_classes: int, image_size: int, patch_size: int, elastic: bool = True) -> KaleidoNet:
+    model = _build_model_inner(num_classes, image_size, patch_size, elastic)
+    if MIN_WIDTH_FRAC > 0:
+        for mod in model.modules():
+            if isinstance(mod, ElasticLinear):
+                mod.min_width = max(1, round(MIN_WIDTH_FRAC * mod.out_features))
+    return model
+
+
+def _build_model_inner(num_classes: int, image_size: int, patch_size: int, elastic: bool = True) -> KaleidoNet:
     return KaleidoNet(
         embed_dim=192,
         num_blocks=4,
@@ -389,6 +408,36 @@ def _run_kaleidonet_variant(
     }
     _save(results, f"{label}.json")
     return results
+
+
+def run_lagrangian_ungated(dataset, seed, steps, data_dir=None):
+    """B2: ungated projected primal-dual baseline (R2 #2, R6 #4).
+
+    Identical to run_lagrangian in every respect except that the ReLU gate is
+    removed from the primal penalty. The dual update is unchanged and was
+    already a projected ascent (lambda clamped to >= 0).
+    """
+    return run_lagrangian(dataset, seed, steps, data_dir=data_dir,
+                          gated=False, label_prefix="ungated")
+
+
+def run_b1_lagrangian(dataset, seed, steps, data_dir=None):
+    """B1: gated Lagrangian with the Gumbel temperature matched to the
+    schedule arm (annealed 1.0 -> 0.1 over 2,500 steps instead of a fixed 5.0).
+    Run with KN_MIN_WIDTH_FRAC set so neither arm can lose a layer."""
+    return run_lagrangian(dataset, seed, steps, data_dir=data_dir,
+                          gated=True, label_prefix="b1_lagrangian",
+                          anneal_tau=True)
+
+
+def run_b1_cubic(dataset, seed, steps, data_dir=None):
+    """B1: the schedule arm under the identical floor, so the comparison is
+    like-for-like. Otherwise identical to the full cubic configuration."""
+    return _run_kaleidonet_variant(
+        dataset, seed, steps, label_prefix="b1_cubic",
+        gradient_masking_enabled=True, dual_rate_enabled=True,
+        data_dir=data_dir,
+    )
 
 
 def run_cubic_only(dataset, seed, steps, data_dir=None):
@@ -764,7 +813,8 @@ def run_linear(dataset, seed, steps, data_dir=None):
     return results
 
 
-def run_lagrangian(dataset, seed, steps, data_dir=None):
+def run_lagrangian(dataset, seed, steps, data_dir=None, gated=True,
+                   label_prefix="lagrangian", anneal_tau=False):
     """Lagrangian FLOPs-constrained pruning baseline.
 
     Uses dual ascent on a Lagrange multiplier to enforce a FLOPs budget.
@@ -774,15 +824,19 @@ def run_lagrangian(dataset, seed, steps, data_dir=None):
 
     Logs mask logit distributions at eval steps to demonstrate uniform collapse.
     """
-    label = f"lagrangian_{dataset}_seed{seed}"
-    print(f"\n{'='*60}\n  Lagrangian Pruning | {dataset} | seed={seed} | {steps} steps\n{'='*60}")
+    label = f"{label_prefix}_{dataset}_seed{seed}"
+    _kind = "gated hinge" if gated else "UNGATED projected primal-dual"
+    print(f"\n{'='*60}\n  Lagrangian Pruning ({_kind}) | {dataset} | seed={seed} | {steps} steps\n{'='*60}")
 
     set_seed(seed)
     (train_loader, val_loader), num_classes, img_size, patch_size = get_loaders(dataset, data_dir=data_dir)
     model = build_model(num_classes, img_size, patch_size, elastic=True)
     dense_flops, init_active = calibrate_flops_budget(model, img_size, patch_size)
 
-    target_flops_ratio = 0.5
+    # B1: the Lagrangian arm's SOFT target is calibrated per dataset so its
+    # HARD executed FLOPs match the schedule arm (R2 #5). Default 0.5 keeps the
+    # original baseline untouched.
+    target_flops_ratio = float(os.environ.get("KN_TARGET_FLOPS_RATIO", "0.5"))
     print(f"  Dense FLOPs:   {dense_flops:,}")
     print(f"  Target ratio:  {target_flops_ratio:.0%}")
 
@@ -810,7 +864,9 @@ def run_lagrangian(dataset, seed, steps, data_dir=None):
         target_flops_ratio=target_flops_ratio,
         lr=3e-4,
         lambda_init=0.01,
-        lambda_lr=0.01,
+        lambda_lr=0.01,   # eta_lambda, approved 20 Aug
+        gated=gated,
+        anneal_tau=anneal_tau,
         max_steps=steps,
         warmup_steps=int(steps * 0.05),
         seed=seed,
@@ -941,6 +997,9 @@ METHOD_RUNNERS = {
     "random": run_random,
     "linear": run_linear,
     "lagrangian": run_lagrangian,
+    "ungated": run_lagrangian_ungated,
+    "b1_lagrangian": run_b1_lagrangian,
+    "b1_cubic": run_b1_cubic,
     "kaleidonet": run_kaleidonet,
     # Schedule add-on ablation variants
     "cubic_only": run_cubic_only,
